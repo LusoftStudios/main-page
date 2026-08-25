@@ -27,13 +27,10 @@ export function StickyContactCta() {
   if (!visible) return null;
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-card-border bg-surface/95 p-4 backdrop-blur-md md:hidden">
+    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-card-border bg-card/95 p-4 shadow-lg backdrop-blur-md md:hidden">
       <div className="mx-auto flex max-w-lg items-center justify-between gap-4">
-        <p className="text-sm font-medium">{t("label")}</p>
-        <Link
-          href="/contact"
-          className="shrink-0 rounded-full bg-accent px-4 py-2 text-sm font-semibold text-white"
-        >
+        <p className="text-sm font-medium text-foreground">{t("label")}</p>
+        <Link href="/contact" className="btn-primary shrink-0 px-4 py-2 text-sm">
           {t("button")}
         </Link>
       </div>

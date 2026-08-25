@@ -128,7 +128,7 @@ export default async function BlogPostPage({ params }: Props) {
           <Reveal className="mt-10">
             <Link
               href="/contact"
-              className="inline-flex rounded-full bg-accent px-6 py-3 text-sm font-semibold text-white transition-shadow hover:shadow-[0_0_24px_var(--accent-glow)]"
+              className="btn-primary px-6 py-3 text-sm"
             >
               {tb("cta")}
             </Link>

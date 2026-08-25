@@ -19,16 +19,16 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative mt-auto border-t border-card-border bg-surface">
-      <div className="mx-auto max-w-6xl px-4 py-12 md:px-6">
+    <footer className="mt-auto border-t border-white/10 bg-surface-dark text-[#f0ece6]">
+      <div className="mx-auto max-w-6xl px-4 py-14 md:px-6">
         <div className="grid gap-10 md:grid-cols-3">
           <div className="space-y-4">
-            <CompanyLogo size="md" />
-            <p className="max-w-xs text-sm text-muted">{tf("tagline")}</p>
+            <CompanyLogo size="md" variant="light" />
+            <p className="max-w-xs text-sm text-[#a8a29e]">{tf("tagline")}</p>
           </div>
 
           <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-muted">
+            <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-[#a8a29e]">
               Navigation
             </h3>
             <ul className="space-y-2">
@@ -36,7 +36,7 @@ export function Footer() {
                 <li key={key}>
                   <Link
                     href={href}
-                    className="text-sm text-muted transition-colors hover:text-foreground"
+                    className="text-sm text-[#c9bfb4] transition-colors hover:text-white"
                   >
                     {t(key)}
                   </Link>
@@ -46,14 +46,14 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="mb-4 text-sm font-semibold uppercase tracking-wider text-muted">
+            <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-[#a8a29e]">
               Contact
             </h3>
-            <ul className="space-y-2 text-sm text-muted">
+            <ul className="space-y-2 text-sm text-[#c9bfb4]">
               <li>
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="transition-colors hover:text-accent"
+                  className="transition-colors hover:text-white"
                 >
                   {siteConfig.email}
                 </a>
@@ -61,7 +61,7 @@ export function Footer() {
               <li>
                 <a
                   href={siteConfig.phoneHref}
-                  className="transition-colors hover:text-accent"
+                  className="transition-colors hover:text-white"
                 >
                   {siteConfig.phone}
                 </a>
@@ -73,7 +73,7 @@ export function Footer() {
                     href={siteConfig.social.linkedin}
                     rel="noopener noreferrer"
                     target="_blank"
-                    className="transition-colors hover:text-accent"
+                    className="transition-colors hover:text-white"
                   >
                     LinkedIn
                   </a>
@@ -83,7 +83,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-card-border pt-6 text-xs text-muted">
+        <div className="mt-10 border-t border-white/10 pt-6 text-xs text-[#78716c]">
           <p>
             © {year} {siteConfig.name}. {tf("rights")}
           </p>

@@ -52,7 +52,13 @@
     "titleHighlight": "software that ships",
     "subtitle": "LuSoft Studios delivers custom web apps, mobile products, and AI automation for startups and enterprises — engineered for performance, scale, and long-term growth.",
     "ctaPrimary": "Explore our services",
-    "ctaSecondary": "Book a Discovery Call"
+    "ctaSecondary": "Book a Discovery Call",
+    "panelTitle": "Custom software for teams that need to ship with confidence.",
+    "panelItems": {
+      "web": "Web & mobile products",
+      "cloud": "Cloud & DevOps pipelines",
+      "ai": "AI workflow automation"
+    }
   },
   "services": {
     "label": "What We Do",

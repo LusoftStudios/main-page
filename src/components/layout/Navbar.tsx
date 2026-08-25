@@ -26,8 +26,8 @@ export function Navbar() {
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50">
-      <nav className="glass mx-auto mt-4 flex max-w-6xl items-center justify-between rounded-2xl px-4 py-3 md:px-6">
+    <header className="sticky top-0 z-50 border-b border-card-border bg-card/95 backdrop-blur-md">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 md:px-6">
         <Link href="/" className="group" onClick={() => setOpen(false)}>
           <CompanyLogo size="sm" />
         </Link>
@@ -38,15 +38,15 @@ export function Navbar() {
               key={key}
               href={href}
               className={cn(
-                "relative text-sm transition-colors hover:text-foreground",
-                isActive(href) ? "text-foreground" : "text-muted",
+                "relative text-sm font-medium transition-colors hover:text-accent",
+                isActive(href) ? "text-accent" : "text-muted",
               )}
             >
               {t(key)}
               {isActive(href) && (
                 <motion.span
                   layoutId="nav-indicator"
-                  className="absolute -bottom-1.5 left-0 right-0 h-px bg-accent"
+                  className="absolute -bottom-1 left-0 right-0 h-0.5 bg-accent"
                   transition={{ type: "spring", stiffness: 380, damping: 30 }}
                 />
               )}
@@ -56,10 +56,7 @@ export function Navbar() {
 
         <div className="hidden items-center gap-4 md:flex">
           <LangToggle />
-          <Link
-            href="/contact"
-            className="rounded-full bg-accent px-4 py-2 text-sm font-medium text-white transition-shadow hover:shadow-[0_0_24px_var(--accent-glow)]"
-          >
+          <Link href="/contact" className="btn-primary px-4 py-2 text-sm">
             {t("cta")}
           </Link>
         </div>
@@ -97,33 +94,34 @@ export function Navbar() {
       <AnimatePresence>
         {open && (
           <motion.div
-            initial={{ opacity: 0, y: -8 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            className="glass mx-4 mt-2 rounded-2xl p-4 md:hidden"
+            initial={{ opacity: 0, height: 0 }}
+            animate={{ opacity: 1, height: "auto" }}
+            exit={{ opacity: 0, height: 0 }}
+            transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+            className="overflow-hidden border-t border-card-border bg-card md:hidden"
           >
-            <div className="flex flex-col gap-2">
+            <div className="flex flex-col gap-1 px-4 py-4">
               {navItems.map(({ href, key }) => (
                 <Link
                   key={key}
                   href={href}
                   onClick={() => setOpen(false)}
                   className={cn(
-                    "rounded-lg px-3 py-2 text-sm",
+                    "rounded-lg px-3 py-2.5 text-sm font-medium",
                     isActive(href)
-                      ? "bg-accent/10 text-foreground"
+                      ? "bg-accent-subtle text-accent"
                       : "text-muted",
                   )}
                 >
                   {t(key)}
                 </Link>
               ))}
-              <div className="mt-2 flex items-center justify-between border-t border-card-border pt-4">
+              <div className="mt-3 flex items-center justify-between border-t border-card-border pt-4">
                 <LangToggle />
                 <Link
                   href="/contact"
                   onClick={() => setOpen(false)}
-                  className="rounded-full bg-accent px-4 py-2 text-sm font-medium text-white"
+                  className="btn-primary px-4 py-2 text-sm"
                 >
                   {t("cta")}
                 </Link>

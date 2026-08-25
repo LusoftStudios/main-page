@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Reveal } from "@/components/animations/Reveal";
+import { Section } from "@/components/animations/Section";
+import { ScrollReveal } from "@/components/animations/ScrollMotion";
 
 type FaqItem = {
   question: string;
@@ -19,24 +20,22 @@ export function FaqSection({ label, title, items }: FaqSectionProps) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="border-t border-card-border bg-surface py-24">
+    <Section variant="default">
       <div className="mx-auto max-w-3xl px-4 md:px-6">
-        <Reveal>
-          <p className="text-sm font-medium uppercase tracking-wider text-accent">
-            {label}
-          </p>
-          <h2 className="font-display mt-2 text-3xl font-bold md:text-4xl">
+        <ScrollReveal>
+          <p className="eyebrow">{label}</p>
+          <h2 className="font-display mt-4 text-3xl font-bold md:text-4xl">
             {title}
           </h2>
-        </Reveal>
+        </ScrollReveal>
 
         <div className="mt-10 space-y-3">
           {items.map((item, index) => {
             const isOpen = openIndex === index;
 
             return (
-              <Reveal key={item.question} delay={index * 0.05}>
-                <div className="overflow-hidden rounded-xl border border-card-border bg-card">
+              <ScrollReveal key={item.question} delay={index * 0.05}>
+                <div className="enterprise-card overflow-hidden">
                   <button
                     type="button"
                     className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
@@ -58,7 +57,7 @@ export function FaqSection({ label, title, items }: FaqSectionProps) {
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.25 }}
+                        transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
                       >
                         <p className="border-t border-card-border px-5 py-4 text-sm leading-relaxed text-muted">
                           {item.answer}
@@ -67,11 +66,11 @@ export function FaqSection({ label, title, items }: FaqSectionProps) {
                     )}
                   </AnimatePresence>
                 </div>
-              </Reveal>
+              </ScrollReveal>
             );
           })}
         </div>
       </div>
-    </section>
+    </Section>
   );
 }

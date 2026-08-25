@@ -60,7 +60,7 @@ export function ContactForm() {
 
   const fieldClass = (hasError: boolean) =>
     cn(
-      "w-full rounded-xl border bg-card px-4 py-3 text-sm transition-colors",
+            "w-full rounded-lg border bg-card px-4 py-3 text-sm transition-colors",
       "border-card-border focus:border-accent focus:outline-none",
       hasError && "border-red-500",
     );
@@ -204,7 +204,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full rounded-xl bg-accent px-6 py-3 text-sm font-semibold text-white transition-all hover:shadow-[0_0_32px_var(--accent-glow)] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
+        className="w-full rounded-lg bg-accent px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
       >
         {isSubmitting ? t("submitting") : t("submit")}
       </button>

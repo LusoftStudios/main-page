@@ -17,7 +17,7 @@ export function LangToggle({ className }: { className?: string }) {
   return (
     <div
       className={cn(
-        "flex items-center rounded-full border border-card-border bg-surface p-1 text-xs font-medium",
+        "flex items-center rounded-lg border border-card-border bg-surface p-1 text-xs font-medium",
         className,
       )}
       role="group"
@@ -29,10 +29,10 @@ export function LangToggle({ className }: { className?: string }) {
           type="button"
           onClick={() => switchLocale(loc)}
           className={cn(
-            "rounded-full px-3 py-1.5 uppercase tracking-wider transition-all duration-200",
+            "rounded-md px-3 py-1.5 uppercase tracking-wider transition-all duration-200",
             locale === loc
-              ? "bg-accent text-white shadow-[0_0_16px_var(--accent-glow)]"
-              : "text-muted hover:text-foreground",
+              ? "bg-accent text-white"
+              : "text-muted hover:text-accent",
           )}
           aria-pressed={locale === loc}
         >

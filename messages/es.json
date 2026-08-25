@@ -52,7 +52,13 @@
     "titleHighlight": "software que lanza",
     "subtitle": "LuSoft Studios entrega apps web, productos móviles y automatización con IA para startups y empresas — diseñados para rendimiento, escala y crecimiento a largo plazo.",
     "ctaPrimary": "Explora nuestros servicios",
-    "ctaSecondary": "Agendar llamada de descubrimiento"
+    "ctaSecondary": "Agendar llamada de descubrimiento",
+    "panelTitle": "Software a medida para equipos que necesitan lanzar con confianza.",
+    "panelItems": {
+      "web": "Productos web y móviles",
+      "cloud": "Pipelines cloud y DevOps",
+      "ai": "Automatización con IA"
+    }
   },
   "services": {
     "label": "Lo Que Hacemos",

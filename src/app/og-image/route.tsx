@@ -13,9 +13,8 @@ export async function GET() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "64px",
-          background:
-            "linear-gradient(135deg, #0a0a0b 0%, #1a1a1d 50%, #0a0a0b 100%)",
-          color: "#fafafa",
+          background: "linear-gradient(135deg, #f0ece6 0%, #e8e3db 50%, #ddd6e8 100%)",
+          color: "#1c1917",
           fontFamily: "system-ui, sans-serif",
         }}
       >
@@ -31,52 +30,29 @@ export async function GET() {
             style={{
               width: 80,
               height: 80,
-              borderRadius: 18,
-              border: "2px solid #6366f1",
+              borderRadius: 16,
+              border: "2px solid #553c9a",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
-              background: "#111116",
-              position: "relative",
+              background: "#f7f4ef",
             }}
           >
-            <svg
-              width="44"
-              height="44"
-              viewBox="0 0 48 48"
-              fill="none"
-            >
-              <path
-                d="M13 11h8v18h14v8H13L21 29Z"
-                fill="url(#ogGradient)"
-              />
-              <defs>
-                <linearGradient
-                  id="ogGradient"
-                  x1="8"
-                  y1="8"
-                  x2="40"
-                  y2="40"
-                  gradientUnits="userSpaceOnUse"
-                >
-                  <stop stopColor="#fafafa" />
-                  <stop offset="0.5" stopColor="#a1a1aa" />
-                  <stop offset="1" stopColor="#6366f1" />
-                </linearGradient>
-              </defs>
+            <svg width="44" height="44" viewBox="0 0 48 48" fill="none">
+              <path d="M13 11h8v18h14v8H13L21 29Z" fill="#553c9a" />
             </svg>
           </div>
           <div style={{ display: "flex", flexDirection: "column" }}>
             <span style={{ fontSize: 52, fontWeight: 700 }}>LuSoft Studios</span>
-            <span style={{ fontSize: 18, color: "#6366f1", letterSpacing: 6, marginTop: 4 }}>
+            <span style={{ fontSize: 16, color: "#553c9a", letterSpacing: 5, marginTop: 6 }}>
               CUSTOM SOFTWARE DEVELOPMENT
             </span>
           </div>
         </div>
         <p
           style={{
-            fontSize: 30,
-            color: "#a1a1aa",
+            fontSize: 28,
+            color: "#78716c",
             maxWidth: 860,
             lineHeight: 1.45,
           }}

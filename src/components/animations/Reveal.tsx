@@ -3,11 +3,26 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { cn } from "@/lib/utils";
 
+export {
+  ScrollReveal,
+  Parallax,
+  ScrollStagger,
+  ScrollStaggerItem,
+} from "@/components/animations/ScrollMotion";
+
 type RevealProps = {
   children: React.ReactNode;
   className?: string;
   delay?: number;
   direction?: "up" | "down" | "left" | "right" | "none";
+};
+
+const offsets = {
+  up: { y: 40, x: 0 },
+  down: { y: -40, x: 0 },
+  left: { x: 40, y: 0 },
+  right: { x: -40, y: 0 },
+  none: { x: 0, y: 0 },
 };
 
 export function Reveal({
@@ -17,15 +32,6 @@ export function Reveal({
   direction = "up",
 }: RevealProps) {
   const reducedMotion = useReducedMotion();
-
-  const offsets = {
-    up: { y: 32, x: 0 },
-    down: { y: -32, x: 0 },
-    left: { x: 32, y: 0 },
-    right: { x: -32, y: 0 },
-    none: { x: 0, y: 0 },
-  };
-
   const offset = offsets[direction];
 
   if (reducedMotion) {
@@ -37,25 +43,27 @@ export function Reveal({
       className={className}
       initial={{ opacity: 0, ...offset }}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, margin: "-80px" }}
-      transition={{ duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
+      viewport={{ once: true, margin: "-80px", amount: 0.2 }}
+      transition={{
+        duration: 0.6,
+        delay,
+        ease: [0.22, 1, 0.36, 1],
+      }}
     >
       {children}
     </motion.div>
   );
 }
 
-type StaggerContainerProps = {
-  children: React.ReactNode;
-  className?: string;
-  stagger?: number;
-};
-
 export function StaggerContainer({
   children,
   className,
   stagger = 0.1,
-}: StaggerContainerProps) {
+}: {
+  children: React.ReactNode;
+  className?: string;
+  stagger?: number;
+}) {
   const reducedMotion = useReducedMotion();
 
   if (reducedMotion) {
@@ -67,7 +75,7 @@ export function StaggerContainer({
       className={className}
       initial="hidden"
       whileInView="visible"
-      viewport={{ once: true, margin: "-60px" }}
+      viewport={{ once: true, margin: "-60px", amount: 0.15 }}
       variants={{
         hidden: {},
         visible: { transition: { staggerChildren: stagger } },
@@ -95,11 +103,11 @@ export function StaggerItem({
     <motion.div
       className={className}
       variants={{
-        hidden: { opacity: 0, y: 24 },
+        hidden: { opacity: 0, y: 32 },
         visible: {
           opacity: 1,
           y: 0,
-          transition: { duration: 0.5, ease: [0.22, 1, 0.36, 1] },
+          transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
         },
       }}
     >
@@ -114,18 +122,7 @@ type GlowCardProps = {
 };
 
 export function GlowCard({ children, className }: GlowCardProps) {
-  const reducedMotion = useReducedMotion();
-
   return (
-    <motion.div
-      className={cn(
-        "glow-border rounded-2xl bg-card p-6 transition-colors duration-300",
-        className,
-      )}
-      whileHover={reducedMotion ? undefined : { y: -4, scale: 1.01 }}
-      transition={{ type: "spring", stiffness: 300, damping: 24 }}
-    >
-      {children}
-    </motion.div>
+    <div className={cn("enterprise-card p-6", className)}>{children}</div>
   );
 }

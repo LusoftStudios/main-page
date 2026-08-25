@@ -22,7 +22,7 @@ export function Breadcrumbs({ locale, items }: BreadcrumbsProps) {
   return (
     <>
       <JsonLd data={breadcrumbSchema(locale, schemaItems)} />
-      <nav aria-label="Breadcrumb" className="mb-6">
+      <nav aria-label="Breadcrumb" className="mb-6 pt-8 md:pt-10">
         <ol className="flex flex-wrap items-center gap-2 text-sm text-muted">
           {items.map((item, index) => {
             const isLast = index === items.length - 1;
