@@ -83,7 +83,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-white/10 pt-6 text-xs text-[#78716c]">
+        <div className="mt-10 border-t border-white/10 pt-6 text-xs text-muted-light">
           <p>
             © {year} {siteConfig.name}. {tf("rights")}
           </p>

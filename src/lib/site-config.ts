@@ -1,7 +1,26 @@
+function normalizeSiteUrl(url: string): string {
+  const trimmed = url.trim();
+  const withProtocol = /^https?:\/\//i.test(trimmed)
+    ? trimmed
+    : `https://${trimmed}`;
+
+  try {
+    const parsed = new URL(withProtocol);
+    if (parsed.hostname === "lusoftstudios.com") {
+      parsed.hostname = "www.lusoftstudios.com";
+    }
+    return parsed.origin;
+  } catch {
+    return "https://www.lusoftstudios.com";
+  }
+}
+
 export const siteConfig = {
   name: "LuSoft Studios",
   shortName: "LuSoft",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://lusoftstudios.com",
+  url: normalizeSiteUrl(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.lusoftstudios.com",
+  ),
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "luis@lusoftstudios.com",
   phone: process.env.NEXT_PUBLIC_CONTACT_PHONE ?? "+506 6184 7143",
   phoneHref: process.env.NEXT_PUBLIC_CONTACT_PHONE_HREF ?? "tel:+50661847143",
