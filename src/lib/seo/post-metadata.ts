@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { siteConfig } from "@/lib/site-config";
 import { routing } from "@/i18n/routing";
+import { blogMarkdownUrl } from "@/lib/llms/paths";
 
 type PostMetadataInput = {
   locale: string;
@@ -26,6 +27,9 @@ export function generatePostMetadata({
         `${siteConfig.url}/${loc}/blog/${slug}`,
       ]),
     ),
+    types: {
+      "text/markdown": blogMarkdownUrl(locale, slug),
+    },
   };
   alternates.languages!["x-default"] = `${siteConfig.url}/en/blog/${slug}`;
 

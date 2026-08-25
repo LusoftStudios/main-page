@@ -96,6 +96,15 @@ export async function getBlogPost(
   return { ...post, content: html };
 }
 
+export function getBlogPostMarkdownRaw(
+  slug: string,
+  locale: string,
+): string | null {
+  const filePath = path.join(BLOG_DIR, slug, `${locale}.md`);
+  if (!fs.existsSync(filePath)) return null;
+  return fs.readFileSync(filePath, "utf-8");
+}
+
 export function getBlogAlternates(slug: string): string[] {
   const dir = path.join(BLOG_DIR, slug);
   if (!fs.existsSync(dir)) return [];

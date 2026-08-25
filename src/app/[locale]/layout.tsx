@@ -42,9 +42,6 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     images: [{ url: "/og-image", width: 1200, height: 630 }],
   },
-  other: {
-    "llms-txt": "/llms.txt",
-  },
 };
 
 type Props = {
@@ -72,6 +69,13 @@ export default async function LocaleLayout({ children, params }: Props) {
       data-scroll-behavior="smooth"
       className={`${geistSans.variable} ${geistMono.variable} ${dmSans.variable} h-full antialiased`}
     >
+      <head>
+        <link
+          rel="describedby"
+          href={`${siteConfig.url}/llms.txt`}
+          type="text/markdown"
+        />
+      </head>
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <NextIntlClientProvider messages={messages}>
           <Navbar />

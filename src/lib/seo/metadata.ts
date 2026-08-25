@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/lib/site-config";
+import { pageMarkdownUrl } from "@/lib/llms/paths";
 
 export type SeoPagePath =
   | ""
@@ -18,6 +19,7 @@ export async function generatePageMetadata(
 ): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace });
   const url = `${siteConfig.url}/${locale}${path}`;
+  const markdownPath = path === "" ? "home" : path.slice(1);
 
   return {
     title: t("title"),
@@ -32,6 +34,9 @@ export async function generatePageMetadata(
         en: `${siteConfig.url}/en${path}`,
         es: `${siteConfig.url}/es${path}`,
         "x-default": `${siteConfig.url}/en${path}`,
+      },
+      types: {
+        "text/markdown": pageMarkdownUrl(locale, markdownPath),
       },
     },
     openGraph: {
