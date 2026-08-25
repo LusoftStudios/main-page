@@ -1,0 +1,366 @@
+{
+  "metadata": {
+    "home": {
+      "title": "Custom Software Development Company | LuSoft Studios",
+      "description": "LuSoft Studios builds custom web apps, mobile applications, cloud infrastructure, and AI automation for startups and enterprises. Remote software development studio.",
+      "keywords": "custom software development, web development company, mobile app development, AI automation, software studio, Next.js development"
+    },
+    "services": {
+      "title": "Web, Mobile & AI Development Services | LuSoft Studios",
+      "description": "Full-stack software development services: custom web apps with Next.js, mobile apps, cloud DevOps, and AI workflow automation. Tailored to your business goals.",
+      "keywords": "software development services, web development services, mobile app development, cloud DevOps services, AI integration"
+    },
+    "about": {
+      "title": "About LuSoft Studios — Software Engineering Team",
+      "description": "Meet LuSoft Studios — a software engineering studio founded by Luis, delivering custom digital products with craftsmanship, partnership, and innovation.",
+      "keywords": "about LuSoft Studios, software engineering team, custom software company, Luis founder"
+    },
+    "contact": {
+      "title": "Contact LuSoft Studios — Start Your Software Project",
+      "description": "Contact LuSoft Studios for custom software development. Request a quote for web, mobile, cloud, or AI projects. We respond within one business day.",
+      "keywords": "contact software development company, hire software developers, software project quote"
+    },
+    "privacy": {
+      "title": "Privacy Policy | LuSoft Studios",
+      "description": "LuSoft Studios privacy policy. Learn how we collect, use, and protect your personal data when you use our website and contact forms.",
+      "keywords": "privacy policy, data protection, LuSoft Studios"
+    },
+    "blog": {
+      "title": "Software Development Blog & Insights | LuSoft Studios",
+      "description": "Expert articles on custom software development, MVP planning, Next.js, and choosing a development partner. Insights from LuSoft Studios.",
+      "keywords": "software development blog, MVP guide, Next.js, development partner, tech insights"
+    },
+    "portfolio": {
+      "title": "Our Work — Software Projects & Case Studies | LuSoft Studios",
+      "description": "Explore software projects delivered by LuSoft Studios, including Influent's bilingual marketing site and our own Next.js platform.",
+      "keywords": "software portfolio, web development case study, Astro website, Next.js project, LuSoft Studios work"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Work",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "blog": "Blog",
+    "cta": "Book a Discovery Call"
+  },
+  "hero": {
+    "badge": "Custom Software Development Studio",
+    "title": "We build",
+    "titleHighlight": "software that ships",
+    "subtitle": "LuSoft Studios delivers custom web apps, mobile products, and AI automation for startups and enterprises — engineered for performance, scale, and long-term growth.",
+    "ctaPrimary": "Explore our services",
+    "ctaSecondary": "Book a Discovery Call"
+  },
+  "services": {
+    "label": "What We Do",
+    "title": "Software development services built for tomorrow",
+    "subtitle": "From concept to launch, we deliver software that performs at the edge of innovation.",
+    "learnMore": "View all services",
+    "contactLink": "Request a project quote",
+    "processTitle": "Our development process",
+    "processSubtitle": "Five phases from first conversation to production — transparent, structured, and built for launch-ready results.",
+    "processDurationLabel": "Duration",
+    "processInvolvementLabel": "Your involvement",
+    "processBlogLink": "Read the full process guide",
+    "portfolioLink": "View our work",
+    "processSteps": {
+      "discovery": {
+        "title": "Discovery & Requirements",
+        "description": "Kickoff call, requirements workshop, technical assessment, and a written scope document with timeline and estimate.",
+        "duration": "3–7 days",
+        "involvement": "High — kickoff + workshops"
+      },
+      "design": {
+        "title": "Design & UX",
+        "description": "Wireframes, visual direction, high-fidelity mockups, and interaction notes — with structured review rounds until you sign off.",
+        "duration": "1–2 weeks",
+        "involvement": "High — review rounds"
+      },
+      "development": {
+        "title": "Development & Build-out",
+        "description": "Next.js build with component development, integrations, SEO, accessibility, and weekly staging demos so you track progress live.",
+        "duration": "2–6 weeks",
+        "involvement": "Medium — weekly demos"
+      },
+      "qa": {
+        "title": "QA & Review",
+        "description": "Cross-browser and device testing, performance and SEO audits, client UAT on staging, and bug fixes before launch.",
+        "duration": "3–5 days",
+        "involvement": "Medium — UAT feedback"
+      },
+      "production": {
+        "title": "Ship to Production",
+        "description": "Domain and DNS setup, production deploy with SSL, Search Console, smoke testing, and full documentation handoff.",
+        "duration": "1–3 days",
+        "involvement": "Low — final approval"
+      }
+    },
+    "items": {
+      "labels": {
+        "stack": "Tech Stack",
+        "forWhom": "Ideal For"
+      },
+      "web": {
+        "title": "Custom Web Development",
+        "description": "High-performance web applications with modern stacks, responsive design, and seamless user experiences.",
+        "details": "We build production-grade web applications using Next.js, React, and TypeScript — optimized for SEO, accessibility, and Core Web Vitals. From marketing sites to complex SaaS dashboards, every project is architected for scale and maintainability.",
+        "stack": "Next.js, React, TypeScript, Tailwind CSS, Node.js",
+        "forWhom": "Startups, SaaS companies, and enterprises needing fast, SEO-friendly web products."
+      },
+      "mobile": {
+        "title": "Mobile Applications",
+        "description": "Native and cross-platform mobile apps engineered for speed, reliability, and elegant interaction.",
+        "details": "Whether you need a native iOS/Android experience or a cross-platform React Native app, we deliver mobile products with polished UX, offline support, and seamless backend integration.",
+        "stack": "React Native, Swift, Kotlin, Expo",
+        "forWhom": "Businesses launching consumer apps, field tools, or mobile-first products."
+      },
+      "cloud": {
+        "title": "Cloud & DevOps",
+        "description": "Scalable cloud architecture, CI/CD pipelines, and infrastructure that grows with your business.",
+        "details": "We design cloud-native infrastructure on AWS, Vercel, and Azure — with automated CI/CD, containerization, monitoring, and security best practices baked in from day one.",
+        "stack": "AWS, Vercel, Docker, GitHub Actions, Terraform",
+        "forWhom": "Teams scaling products, migrating legacy systems, or needing reliable DevOps pipelines."
+      },
+      "ai": {
+        "title": "AI & Automation",
+        "description": "Intelligent workflows, machine learning integrations, and automation that unlock real efficiency.",
+        "details": "From LLM-powered chat interfaces to workflow automation and data pipelines, we integrate AI into your product in practical, measurable ways — not hype, but real efficiency gains.",
+        "stack": "OpenAI, LangChain, Python, vector databases, REST APIs",
+        "forWhom": "Companies looking to automate processes, add AI features, or build intelligent products."
+      }
+    },
+    "pageIntro": "Every engagement is tailored. We combine deep technical expertise with a product mindset to ship software that matters. Explore our core capabilities below or contact us for a custom proposal."
+  },
+  "about": {
+    "label": "Who We Are",
+    "title": "Crafting software with purpose",
+    "story": "LuSoft Studios was founded on a simple belief: software should feel as refined as the problems it solves. Named after Luis and built on a passion for engineering excellence, we partner with ambitious teams to turn complex ideas into elegant digital products.",
+    "storyExtended": "Whether you're launching a new venture or modernizing legacy systems, we bring the same dedication to every line of code — transparent communication, iterative delivery, and results you can measure.",
+    "entityStatement": "LuSoft Studios is a custom software development company offering web development, mobile applications, cloud infrastructure, and AI automation services to clients worldwide.",
+    "valuesTitle": "Our Values",
+    "values": {
+      "craft": {
+        "title": "Craftsmanship",
+        "description": "We treat every project as a portfolio piece — clean architecture, thoughtful UX, and code we're proud to maintain."
+      },
+      "partnership": {
+        "title": "Partnership",
+        "description": "We embed with your team, communicate clearly, and align every sprint with your business goals."
+      },
+      "innovation": {
+        "title": "Innovation",
+        "description": "We stay at the frontier of technology so your product is built for today and ready for tomorrow."
+      }
+    },
+    "founderTitle": "Founder",
+    "founderName": "Luis",
+    "founderRole": "Founder & Software Engineer",
+    "founderBio": "Luis founded LuSoft Studios to bring disciplined engineering and product thinking to every project. With experience across full-stack web development, mobile apps, and cloud systems, he leads the studio's mission to build software that clients are proud to ship.",
+    "founderLinkedIn": "Connect on LinkedIn",
+    "teamTitle": "The Studio",
+    "teamPlaceholder": "A focused team of engineers, designers, and strategists — ready to build your next chapter."
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's build something remarkable",
+    "subtitle": "Tell us about your project. We'll respond within one business day.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "locationLabel": "Location",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Jane Doe",
+      "email": "Email Address",
+      "emailPlaceholder": "you@company.com",
+      "phone": "Phone (optional)",
+      "phonePlaceholder": "+506 6184 7143",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project, timeline, and goals...",
+      "projectType": "Project Type",
+      "projectTypePlaceholder": "Select a type",
+      "projectTypes": {
+        "web": "Web Application",
+        "mobile": "Mobile App",
+        "cloud": "Cloud / DevOps",
+        "ai": "AI / Automation",
+        "other": "Other"
+      },
+      "timeline": "Timeline",
+      "timelinePlaceholder": "Select a timeline",
+      "timelines": {
+        "asap": "ASAP",
+        "short": "1–3 months",
+        "medium": "3–6 months",
+        "exploring": "Just exploring"
+      },
+      "budget": "Budget (optional)",
+      "budgetPlaceholder": "Select a range",
+      "budgets": {
+        "under5k": "Under $5k",
+        "5to15k": "$5k – $15k",
+        "15to50k": "$15k – $50k",
+        "over50k": "$50k+",
+        "unsure": "Not sure yet"
+      },
+      "submit": "Send Message",
+      "submitting": "Sending...",
+      "success": "Message sent! We'll be in touch soon.",
+      "error": "Something went wrong. Please try again or email us directly.",
+      "validation": {
+        "nameMin": "Name must be at least 2 characters",
+        "emailInvalid": "Please enter a valid email",
+        "messageMin": "Message must be at least 10 characters"
+      }
+    }
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Frequently asked questions",
+    "items": {
+      "services": {
+        "question": "What services does LuSoft Studios offer?",
+        "answer": "LuSoft Studios offers custom web development, mobile application development, cloud & DevOps engineering, and AI & automation integration. We serve startups, SMBs, and enterprises worldwide on a project or retainer basis."
+      },
+      "technologies": {
+        "question": "What technologies do you use?",
+        "answer": "Our primary stack includes Next.js, React, TypeScript, Node.js, React Native, AWS, Vercel, and modern AI APIs. We choose the best tools for each project's requirements, performance goals, and long-term maintainability."
+      },
+      "clients": {
+        "question": "Who do you work with?",
+        "answer": "We partner with startups launching MVPs, growing companies scaling their products, and enterprises modernizing legacy systems. If you need reliable, well-crafted software — we're a fit."
+      },
+      "process": {
+        "question": "What does your development process look like?",
+        "answer": "We follow five phases: Discovery (requirements and scope), Design (wireframes and mockups), Development (weekly staging demos), QA (testing and client UAT), and Production (deploy, documentation, and handoff)."
+      },
+      "cost": {
+        "question": "How much does custom software development cost?",
+        "answer": "Project costs depend on scope, complexity, and timeline. A focused MVP typically starts from a few weeks of work; larger platforms require detailed scoping. Contact us with your requirements for a tailored estimate."
+      },
+      "remote": {
+        "question": "Do you work remotely?",
+        "answer": "Yes. LuSoft Studios operates remotely and serves clients worldwide. We collaborate via video calls, async updates, and modern project management tools — with clear communication across time zones."
+      }
+    }
+  },
+  "privacy": {
+    "label": "Legal",
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: August 2026",
+    "intro": "LuSoft Studios (\"we\", \"us\", \"our\") respects your privacy. This policy explains how we collect, use, and protect personal information when you visit our website or contact us.",
+    "sections": {
+      "collect": {
+        "title": "Information we collect",
+        "body": "When you submit our contact form, we collect your name, email address, optional phone number, and message content. We also collect standard analytics data such as page views, browser type, and device information if analytics are enabled."
+      },
+      "use": {
+        "title": "How we use your information",
+        "body": "We use your contact information solely to respond to your inquiry, provide services you request, and improve our website. We do not sell your personal data to third parties."
+      },
+      "storage": {
+        "title": "Data storage & security",
+        "body": "Contact form submissions are transmitted securely and stored only as long as needed to respond to your request. We implement reasonable technical measures to protect your data."
+      },
+      "rights": {
+        "title": "Your rights",
+        "body": "You may request access, correction, or deletion of your personal data by contacting us at the email address listed on our contact page. We will respond within a reasonable timeframe."
+      },
+      "cookies": {
+        "title": "Cookies",
+        "body": "Our website may use essential cookies for functionality and optional analytics cookies. You can control cookie preferences through your browser settings."
+      },
+      "contact": {
+        "title": "Contact us",
+        "body": "For privacy-related questions, contact us at luis@lusoftstudios.com or through our contact page."
+      }
+    }
+  },
+  "homePreview": {
+    "servicesTitle": "Software development capabilities",
+    "servicesSubtitle": "End-to-end custom software solutions",
+    "portfolioTitle": "Recent work",
+    "portfolioSubtitle": "Production sites we've designed and built for clients",
+    "viewWork": "View all projects",
+    "blogTitle": "From the blog",
+    "blogSubtitle": "Practical guides on building products and choosing technology",
+    "viewAll": "View all articles",
+    "testimonialsTitle": "What clients say",
+    "testimonialsSubtitle": "Partnerships built on clarity, craft, and results",
+    "aboutTitle": "Built by engineers",
+    "aboutText": "We don't just write code — we architect experiences. LuSoft Studios is where ambitious ideas meet disciplined engineering.",
+    "aboutLink": "Learn about our team",
+    "ctaTitle": "Ready to start?",
+    "ctaText": "Let's discuss your vision and map the path from prototype to production.",
+    "ctaButton": "Book a Discovery Call"
+  },
+  "footer": {
+    "tagline": "Engineering tomorrow's software, today.",
+    "rights": "All rights reserved."
+  },
+  "portfolio": {
+    "label": "Our Work",
+    "title": "Projects we're proud of",
+    "subtitle": "Selected software we've delivered — from marketing sites to full-stack platforms.",
+    "featured": "Featured",
+    "viewLive": "View live site",
+    "viewProject": "View project",
+    "stackLabel": "Tech stack",
+    "items": {
+      "influent": {
+        "title": "Influent — Influencer Marketing Agency",
+        "summary": "Bilingual corporate website for a Costa Rican influencer marketing agency, showcasing services, talent portfolio, campaigns, and brand partnerships.",
+        "highlights": [
+          "ES/EN bilingual site with clear information architecture",
+          "Services showcase and talent portfolio grid",
+          "Campaign gallery, client strip, and contact form"
+        ]
+      },
+      "lusoft": {
+        "title": "LuSoft Studios — Company Website",
+        "summary": "Our own marketing platform — bilingual, SEO-optimized, with blog, contact form, and immersive brand experience.",
+        "highlights": [
+          "Next.js 16 with next-intl for EN/ES",
+          "AI SEO: JSON-LD, sitemap, llms.txt, dynamic OG images",
+          "Blog, services, FAQ, and Resend-powered contact form"
+        ]
+      }
+    }
+  },
+  "testimonials": {
+    "spotlight": "Client spotlight",
+    "viewProject": "View the Influent project",
+    "items": {
+      "fabian": {
+        "quote": "LuSoft delivered a polished bilingual site for Influent — clear structure for our services, talent portfolio, and brand partnerships. Communication was smooth from start to launch.",
+        "author": "Fabian Jiménez",
+        "role": "Commercial Lead",
+        "company": "Influent"
+      }
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "home": "Back to Home",
+    "services": "View Services",
+    "contact": "Contact Us"
+  },
+  "stickyCta": {
+    "label": "Ready to build?",
+    "button": "Book a Discovery Call"
+  },
+  "blog": {
+    "label": "Insights",
+    "title": "Software development blog",
+    "subtitle": "Practical guides on building products, choosing partners, and making smart technology decisions.",
+    "readMore": "Read article",
+    "minRead": "min read",
+    "by": "By",
+    "related": "Related articles",
+    "cta": "Start your project",
+    "empty": "No articles yet. Check back soon."
+  }
+}
