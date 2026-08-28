@@ -28,7 +28,7 @@
       "five": { "title": "Launch", "description": "Domain, SSL, Google Search Console, and handoff documentation." }
     },
     "pricingTitle": "How much does a website cost in Costa Rica?",
-    "pricingBody": "A professional business website typically starts around $800–$2,500 USD depending on pages, design complexity, and features (blog, booking, e-commerce, bilingual). We provide a fixed quote after the discovery call — no surprises. Payment can be split across project milestones.",
+    "pricingBody": "A professional business website typically starts around $400 USD depending on pages, design complexity, and features (blog, booking, e-commerce, bilingual). Most complete projects fall between $400 and $2,500 USD. We provide a fixed quote after the discovery call — no surprises. Payment can be split across project milestones.",
     "faq": {
       "label": "FAQ",
       "title": "Common questions about creating a website",
@@ -160,7 +160,7 @@
     "processSubtitle": "Ballpark figures in USD — every project is quoted individually.",
     "process": {
       "one": { "title": "Basic landing page ($400–$900)", "description": "One-page site for a specific offer or campaign. Good for testing an idea or a simple presence." },
-      "two": { "title": "Business website ($800–$2,500)", "description": "Multi-page site: home, services, about, contact. Custom design, mobile-friendly, basic SEO." },
+      "two": { "title": "Business website ($400–$2,500)", "description": "Multi-page site: home, services, about, contact. Custom design, mobile-friendly, basic SEO." },
       "three": { "title": "Advanced site ($2,500–$6,000+)", "description": "Blog, bilingual, integrations, custom functionality, or higher design polish." },
       "four": { "title": "E-commerce & web apps ($5,000+)", "description": "Online stores, client portals, and SaaS-style products — scoped by features." },
       "five": { "title": "Ongoing costs", "description": "Domain (~$15/yr), hosting (~$10–$50/mo), and optional maintenance or content updates." }

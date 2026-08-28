@@ -16,7 +16,7 @@ Esta guía te da **rangos reales** y te ayuda a entender en qué se va el dinero
 | Tipo de sitio | Rango en USD |
 |---------------|--------------|
 | Landing de una página | $400 – $900 |
-| Web corporativa (5–8 páginas) | $800 – $2,500 |
+| Web corporativa (5–8 páginas) | $400 – $2,500 |
 | Sitio avanzado (blog, bilingüe, integraciones) | $2,500 – $6,000+ |
 | Tienda online / web app | $5,000+ |
 
@@ -83,7 +83,7 @@ Antes de pagar, verificá que el presupuesto diga:
 
 **Freelancer:** $300–$2,000 USD según experiencia. Puede ser excelente o arriesgado si desaparece a mitad de proyecto.
 
-**Estudio / agencia:** $800–$6,000+ USD. Más proceso, más respaldo, más caro — pero más predecible para negocios que no pueden permitirse rehacer la web.
+**Estudio / agencia:** $400–$6,000+ USD. Más proceso, más respaldo, más caro — pero más predecible para negocios que no pueden permitirse rehacer la web.
 
 En LuSoft Studios cotizamos por proyecto con alcance claro y pagos por etapas.
 

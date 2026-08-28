@@ -28,7 +28,7 @@
       "five": { "title": "Lanzamiento", "description": "Dominio, SSL, Google Search Console y documentación de entrega." }
     },
     "pricingTitle": "¿Cuánto cuesta una página web en Costa Rica?",
-    "pricingBody": "Un sitio web profesional para negocios suele partir de $800–$2,500 USD según páginas, complejidad del diseño y funciones (blog, reservas, e-commerce, bilingüe). Damos cotización fija después de la llamada inicial — sin sorpresas. El pago puede dividirse por hitos del proyecto.",
+    "pricingBody": "Un sitio web profesional para negocios suele partir de $400 USD según páginas, complejidad del diseño y funciones (blog, reservas, e-commerce, bilingüe). Proyectos completos suelen estar entre $400 y $2,500 USD. Damos cotización fija después de la llamada inicial — sin sorpresas. El pago puede dividirse por hitos del proyecto.",
     "faq": {
       "label": "Preguntas frecuentes",
       "title": "Dudas comunes sobre crear una página web",
@@ -160,7 +160,7 @@
     "processSubtitle": "Cifras orientativas en USD — cada proyecto se cotiza de forma individual.",
     "process": {
       "one": { "title": "Landing básica ($400–$900)", "description": "Sitio de una página para una oferta o campaña. Buena para probar una idea o presencia simple." },
-      "two": { "title": "Web para negocios ($800–$2,500)", "description": "Sitio multipágina: inicio, servicios, nosotros, contacto. Diseño custom, móvil y SEO básico." },
+      "two": { "title": "Web para negocios ($400–$2,500)", "description": "Sitio multipágina: inicio, servicios, nosotros, contacto. Diseño custom, móvil y SEO básico." },
       "three": { "title": "Sitio avanzado ($2,500–$6,000+)", "description": "Blog, bilingüe, integraciones, funciones custom o mayor nivel de diseño." },
       "four": { "title": "E-commerce y web apps ($5,000+)", "description": "Tiendas online, portales de clientes y productos tipo SaaS — según funciones." },
       "five": { "title": "Costos recurrentes", "description": "Dominio (~$15/año), hosting (~$10–$50/mes) y mantenimiento o actualizaciones opcionales." }

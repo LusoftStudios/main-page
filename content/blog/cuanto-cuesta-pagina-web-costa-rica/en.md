@@ -16,7 +16,7 @@ This guide gives **real ranges** and explains where the money goes.
 | Site type | USD range |
 |-----------|-----------|
 | Single-page landing | $400 – $900 |
-| Corporate site (5–8 pages) | $800 – $2,500 |
+| Corporate site (5–8 pages) | $400 – $2,500 |
 | Advanced site (blog, bilingual, integrations) | $2,500 – $6,000+ |
 | Online store / web app | $5,000+ |
 
@@ -83,7 +83,7 @@ Before paying, verify the proposal states:
 
 **Freelancer:** $300–$2,000 USD depending on experience. Can be great or risky if they disappear mid-project.
 
-**Studio / agency:** $800–$6,000+ USD. More process, more backup, higher cost — but more predictable for businesses that can't afford to rebuild.
+**Studio / agency:** $400–$6,000+ USD. More process, more backup, higher cost — but more predictable for businesses that can't afford to rebuild.
 
 At LuSoft Studios we quote per project with clear scope and milestone payments.
 

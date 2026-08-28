@@ -86,7 +86,7 @@ Los precios varían mucho. En términos generales en Costa Rica:
 |------|-------------------|
 | Plantilla / DIY | $0–$200 USD + mensualidad |
 | Freelancer básico | $300–$1,500 USD |
-| Agencia / desarrollo profesional | $800–$6,000+ USD |
+| Agencia / desarrollo profesional | $400–$6,000+ USD |
 
 Para un desglose honesto, leé nuestra guía de [cuánto cuesta una página web en Costa Rica](/es/cuanto-cuesta-pagina-web).
 

@@ -86,7 +86,7 @@ Prices vary widely. Rough ranges in Costa Rica:
 |------|----------------|
 | Template / DIY | $0–$200 USD + monthly fees |
 | Basic freelancer | $300–$1,500 USD |
-| Agency / professional build | $800–$6,000+ USD |
+| Agency / professional build | $400–$6,000+ USD |
 
 For an honest breakdown, read [how much a website costs in Costa Rica](/en/website-cost-costa-rica).
 
