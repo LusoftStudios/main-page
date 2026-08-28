@@ -24,7 +24,7 @@ export function ServicesPreview() {
           <p className="mt-3 max-w-2xl text-muted">{t("servicesSubtitle")}</p>
         </ScrollReveal>
 
-        <ScrollStagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <ScrollStagger className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {services.map((service) => (
             <ScrollStaggerItem key={service.id}>
               <ServiceCard service={service} />

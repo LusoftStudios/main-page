@@ -2,13 +2,13 @@
   "metadata": {
     "home": {
       "title": "Custom Software Development Company | LuSoft Studios",
-      "description": "LuSoft Studios builds custom web apps, mobile applications, cloud infrastructure, and AI automation for startups and enterprises. Remote software development studio.",
-      "keywords": "custom software development, web development company, mobile app development, AI automation, software studio, Next.js development"
+      "description": "LuSoft Studios builds custom web apps, mobile applications, cloud infrastructure, AI automation, and social media management for businesses in Costa Rica and Latin America.",
+      "keywords": "custom software development Costa Rica, create website Costa Rica, mobile app development Costa Rica, social media management, web development company Costa Rica"
     },
     "services": {
       "title": "Web, Mobile & AI Development Services | LuSoft Studios",
-      "description": "Full-stack software development services: custom web apps with Next.js, mobile apps, cloud DevOps, and AI workflow automation. Tailored to your business goals.",
-      "keywords": "software development services, web development services, mobile app development, cloud DevOps services, AI integration"
+      "description": "Full-stack software development services: custom web apps with Next.js, mobile apps, cloud DevOps, AI workflow automation, and social media content management. Tailored to your business goals.",
+      "keywords": "software development services, web development services, mobile app development, cloud DevOps services, AI integration, social media management"
     },
     "about": {
       "title": "About LuSoft Studios — Software Engineering Team",
@@ -34,6 +34,33 @@
       "title": "Our Work — Software Projects & Case Studies | LuSoft Studios",
       "description": "Explore software projects delivered by LuSoft Studios, including Influent's bilingual marketing site and our own Next.js platform.",
       "keywords": "software portfolio, web development case study, Astro website, Next.js project, LuSoft Studios work"
+    },
+    "servicePages": {
+      "web": {
+        "title": "Custom Web Development Services | LuSoft Studios",
+        "description": "Production-grade web apps with Next.js, React, and TypeScript — optimized for SEO, accessibility, and Core Web Vitals.",
+        "keywords": "custom web development, Next.js development, React web apps, SEO web development"
+      },
+      "mobile": {
+        "title": "Mobile App Development Services | LuSoft Studios",
+        "description": "Native and cross-platform mobile apps with polished UX, offline support, and backend integration.",
+        "keywords": "mobile app development, React Native apps, iOS Android development"
+      },
+      "cloud": {
+        "title": "Cloud & DevOps Services | LuSoft Studios",
+        "description": "Scalable cloud architecture, CI/CD pipelines, and infrastructure on AWS, Vercel, and Azure.",
+        "keywords": "cloud DevOps services, AWS infrastructure, CI/CD pipelines, Terraform"
+      },
+      "ai": {
+        "title": "AI & Automation Services | LuSoft Studios",
+        "description": "Practical AI integrations, workflow automation, and LLM-powered features with measurable efficiency gains.",
+        "keywords": "AI automation services, LLM integration, workflow automation, machine learning"
+      },
+      "social": {
+        "title": "Social Media Management & Content | LuSoft Studios",
+        "description": "On-brand social content creation, scheduling, and publishing across Instagram, LinkedIn, Facebook, TikTok, and more.",
+        "keywords": "social media management, content creation, organic social media, social media scheduling"
+      }
     }
   },
   "nav": {
@@ -66,6 +93,9 @@
     "subtitle": "From concept to launch, we deliver software that performs at the edge of innovation.",
     "learnMore": "View all services",
     "contactLink": "Request a project quote",
+    "processLink": "See our process",
+    "relatedTitle": "Other services",
+    "relatedSubtitle": "Explore more ways we can help your team ship and grow.",
     "processTitle": "Our development process",
     "processSubtitle": "Five phases from first conversation to production — transparent, structured, and built for launch-ready results.",
     "processDurationLabel": "Duration",
@@ -136,16 +166,38 @@
         "details": "From LLM-powered chat interfaces to workflow automation and data pipelines, we integrate AI into your product in practical, measurable ways — not hype, but real efficiency gains.",
         "stack": "OpenAI, LangChain, Python, vector databases, REST APIs",
         "forWhom": "Companies looking to automate processes, add AI features, or build intelligent products."
+      },
+      "social": {
+        "title": "Social Media Management & Content",
+        "description": "On-brand social content, designed and published across your channels — so you stay visible without the daily grind.",
+        "details": "We handle organic social media management end to end: content strategy, copywriting, graphics and short-form visuals, platform-specific formatting, scheduling, and publishing on Instagram, Facebook, LinkedIn, TikTok, and more. You review, we keep the calendar full and your brand consistent.",
+        "stack": "Canva, CapCut, Meta Business Suite, LinkedIn, scheduling tools",
+        "forWhom": "Brands, local businesses, and founders who need a steady social presence without hiring an in-house social team."
       }
     },
-    "pageIntro": "Every engagement is tailored. We combine deep technical expertise with a product mindset to ship software that matters. Explore our core capabilities below or contact us for a custom proposal."
+    "pageIntro": "Every engagement is tailored. Explore our core capabilities below — each service has its own page with details — or contact us for a custom proposal."
   },
   "about": {
     "label": "Who We Are",
     "title": "Crafting software with purpose",
     "story": "LuSoft Studios was founded on a simple belief: software should feel as refined as the problems it solves. Named after Luis and built on a passion for engineering excellence, we partner with ambitious teams to turn complex ideas into elegant digital products.",
     "storyExtended": "Whether you're launching a new venture or modernizing legacy systems, we bring the same dedication to every line of code — transparent communication, iterative delivery, and results you can measure.",
-    "entityStatement": "LuSoft Studios is a custom software development company offering web development, mobile applications, cloud infrastructure, and AI automation services to clients worldwide.",
+    "entityStatement": "LuSoft Studios is a custom software development company offering web development, mobile applications, cloud infrastructure, AI automation, and social media management services to clients worldwide.",
+    "timelineTitle": "How we got here",
+    "timeline": {
+      "origin": {
+        "title": "Built on a simple belief",
+        "description": "Software should feel as refined as the problems it solves. LuSoft Studios was founded to turn complex ideas into elegant digital products."
+      },
+      "approach": {
+        "title": "Partnership over handoffs",
+        "description": "We embed with your team — transparent communication, iterative delivery, and weekly visibility from kickoff to launch."
+      },
+      "mission": {
+        "title": "Results you can measure",
+        "description": "Whether you're launching a venture or modernizing legacy systems, we bring the same dedication to every line of code."
+      }
+    },
     "valuesTitle": "Our Values",
     "values": {
       "craft": {
@@ -167,7 +219,10 @@
     "founderBio": "Luis founded LuSoft Studios to bring disciplined engineering and product thinking to every project. With experience across full-stack web development, mobile apps, and cloud systems, he leads the studio's mission to build software that clients are proud to ship.",
     "founderLinkedIn": "Connect on LinkedIn",
     "teamTitle": "The Studio",
-    "teamPlaceholder": "A focused team of engineers, designers, and strategists — ready to build your next chapter."
+    "teamPlaceholder": "A focused team of engineers, designers, and strategists — ready to build your next chapter.",
+    "ctaTitle": "Let's build something together",
+    "ctaText": "Tell us about your project — we'd love to hear what you're working on.",
+    "ctaButton": "Book a Discovery Call"
   },
   "contact": {
     "label": "Contact",
@@ -176,6 +231,8 @@
     "emailLabel": "Email",
     "phoneLabel": "Phone",
     "locationLabel": "Location",
+    "locationValue": "Costa Rica · Serving clients nationwide and across Latin America",
+    "whatsappLabel": "WhatsApp",
     "form": {
       "name": "Full Name",
       "namePlaceholder": "Jane Doe",
@@ -192,6 +249,7 @@
         "mobile": "Mobile App",
         "cloud": "Cloud / DevOps",
         "ai": "AI / Automation",
+        "social": "Social Media & Content",
         "other": "Other"
       },
       "timeline": "Timeline",
@@ -304,7 +362,11 @@
   },
   "footer": {
     "tagline": "Engineering tomorrow's software, today.",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "navHeading": "Explore",
+    "guidesHeading": "Guides",
+    "servicesHeading": "Services",
+    "contactHeading": "Contact"
   },
   "portfolio": {
     "label": "Our Work",
@@ -356,7 +418,11 @@
   },
   "stickyCta": {
     "label": "Ready to build?",
-    "button": "Book a Discovery Call"
+    "button": "Get a quote",
+    "whatsapp": "WhatsApp"
+  },
+  "whatsapp": {
+    "label": "Chat with LuSoft Studios on WhatsApp"
   },
   "blog": {
     "label": "Insights",

@@ -1,4 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { Link } from "@/i18n/navigation";
 import { generatePageMetadata } from "@/lib/seo/metadata";
 import { PageHeader } from "@/components/layout/PageHeader";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -8,10 +9,9 @@ import {
   serviceSchemas,
   getServiceSchemaItems,
 } from "@/lib/seo/schema";
-import {
-  ServiceDetail,
-  ProcessSection,
-} from "@/components/services/ServiceDetail";
+import { ServiceCard } from "@/components/services/ServiceCard";
+import { ProcessSection } from "@/components/services/ProcessSection";
+import { ServiceHashRedirect } from "@/components/services/ServiceHashRedirect";
 import { services } from "@/lib/site-config";
 
 type Props = {
@@ -32,6 +32,7 @@ export default async function ServicesPage({ params }: Props) {
 
   return (
     <>
+      <ServiceHashRedirect />
       <JsonLd
         data={[
           organizationSchema(locale),
@@ -51,10 +52,18 @@ export default async function ServicesPage({ params }: Props) {
           <p className="mb-12 max-w-3xl text-muted leading-relaxed">
             {t("pageIntro")}
           </p>
-          <div className="space-y-8">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((service) => (
-              <ServiceDetail key={service.id} service={service} />
+              <ServiceCard key={service.id} service={service} />
             ))}
+          </div>
+          <div className="mt-12 text-center">
+            <Link
+              href="/contact"
+              className="btn-primary px-6 py-3 text-sm"
+            >
+              {t("contactLink")}
+            </Link>
           </div>
         </div>
       </section>

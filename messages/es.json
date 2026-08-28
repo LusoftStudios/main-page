@@ -2,13 +2,13 @@
   "metadata": {
     "home": {
       "title": "Empresa de Desarrollo de Software a Medida | LuSoft Studios",
-      "description": "LuSoft Studios desarrolla aplicaciones web, apps móviles, infraestructura cloud y automatización con IA para startups y empresas. Estudio de software remoto.",
-      "keywords": "desarrollo de software a medida, empresa desarrollo web, desarrollo apps móviles, automatización IA, estudio de software, desarrollo Next.js"
+      "description": "LuSoft Studios desarrolla páginas web, apps móviles, infraestructura cloud, automatización con IA y gestión de redes sociales para negocios en Costa Rica y Latinoamérica.",
+      "keywords": "desarrollo software costa rica, crear pagina web costa rica, desarrollo apps móviles costa rica, gestión redes sociales, empresa desarrollo web costa rica"
     },
     "services": {
       "title": "Servicios de Desarrollo Web, Móvil e IA | LuSoft Studios",
-      "description": "Servicios de desarrollo de software full-stack: apps web con Next.js, aplicaciones móviles, cloud DevOps y automatización con IA adaptados a tu negocio.",
-      "keywords": "servicios desarrollo software, desarrollo web, apps móviles, cloud DevOps, integración IA"
+      "description": "Servicios de desarrollo de software full-stack: apps web con Next.js, aplicaciones móviles, cloud DevOps, automatización con IA y gestión de redes sociales adaptados a tu negocio.",
+      "keywords": "servicios desarrollo software, desarrollo web, apps móviles, cloud DevOps, integración IA, gestión redes sociales"
     },
     "about": {
       "title": "Sobre LuSoft Studios — Equipo de Ingeniería de Software",
@@ -34,6 +34,33 @@
       "title": "Nuestro Trabajo — Proyectos y Casos de Estudio | LuSoft Studios",
       "description": "Explora proyectos de software entregados por LuSoft Studios, incluyendo el sitio bilingüe de Influent y nuestra plataforma Next.js.",
       "keywords": "portafolio software, caso de estudio desarrollo web, sitio Astro, proyecto Next.js, trabajo LuSoft Studios"
+    },
+    "servicePages": {
+      "web": {
+        "title": "Desarrollo Web a Medida | LuSoft Studios",
+        "description": "Aplicaciones web de nivel producción con Next.js, React y TypeScript — optimizadas para SEO, accesibilidad y Core Web Vitals.",
+        "keywords": "desarrollo web a medida, desarrollo Next.js, aplicaciones React, desarrollo web SEO"
+      },
+      "mobile": {
+        "title": "Desarrollo de Apps Móviles | LuSoft Studios",
+        "description": "Apps nativas y multiplataforma con UX pulida, soporte offline e integración backend.",
+        "keywords": "desarrollo apps móviles, apps React Native, desarrollo iOS Android"
+      },
+      "cloud": {
+        "title": "Cloud y DevOps | LuSoft Studios",
+        "description": "Arquitectura cloud escalable, pipelines CI/CD e infraestructura en AWS, Vercel y Azure.",
+        "keywords": "servicios cloud DevOps, infraestructura AWS, pipelines CI/CD, Terraform"
+      },
+      "ai": {
+        "title": "IA y Automatización | LuSoft Studios",
+        "description": "Integraciones de IA prácticas, automatización de workflows y funciones con LLM con ganancias medibles de eficiencia.",
+        "keywords": "servicios automatización IA, integración LLM, automatización workflows, machine learning"
+      },
+      "social": {
+        "title": "Gestión de Redes Sociales y Contenido | LuSoft Studios",
+        "description": "Creación de contenido alineado a tu marca, programación y publicación en Instagram, LinkedIn, Facebook, TikTok y más.",
+        "keywords": "gestión redes sociales, creación de contenido, redes sociales orgánicas, programación redes sociales"
+      }
     }
   },
   "nav": {
@@ -66,6 +93,9 @@
     "subtitle": "Del concepto al lanzamiento, entregamos software que rinde en la frontera de la innovación.",
     "learnMore": "Ver todos los servicios",
     "contactLink": "Solicitar cotización",
+    "processLink": "Ver nuestro proceso",
+    "relatedTitle": "Otros servicios",
+    "relatedSubtitle": "Explora más formas en que podemos ayudarte a lanzar y crecer.",
     "processTitle": "Nuestro proceso de desarrollo",
     "processSubtitle": "Cinco fases desde la primera conversación hasta producción — transparente, estructurado y listo para lanzar.",
     "processDurationLabel": "Duración",
@@ -136,16 +166,38 @@
         "details": "Desde interfaces con LLM hasta automatización de workflows y pipelines de datos, integramos IA de forma práctica y medible — no hype, sino ganancias reales de eficiencia.",
         "stack": "OpenAI, LangChain, Python, bases de datos vectoriales, REST APIs",
         "forWhom": "Empresas que buscan automatizar procesos, añadir funciones de IA o construir productos inteligentes."
+      },
+      "social": {
+        "title": "Gestión de Redes Sociales y Contenido",
+        "description": "Contenido alineado a tu marca, diseñado y publicado en tus canales — para mantener presencia sin el trabajo diario.",
+        "details": "Gestionamos redes sociales orgánicas de punta a punta: estrategia de contenido, copywriting, gráficos y visuales cortos, formato por plataforma, programación y publicación en Instagram, Facebook, LinkedIn, TikTok y más. Tú apruebas, nosotros mantenemos el calendario lleno y tu marca consistente.",
+        "stack": "Canva, CapCut, Meta Business Suite, LinkedIn, herramientas de programación",
+        "forWhom": "Marcas, negocios locales y fundadores que necesitan presencia constante en redes sin contratar un equipo interno."
       }
     },
-    "pageIntro": "Cada proyecto es único. Combinamos expertise técnico profundo con mentalidad de producto para entregar software que importa. Explora nuestras capacidades o contáctanos para una propuesta personalizada."
+    "pageIntro": "Cada proyecto es único. Explora nuestras capacidades — cada servicio tiene su propia página con detalles — o contáctanos para una propuesta personalizada."
   },
   "about": {
     "label": "Quiénes Somos",
     "title": "Software con propósito",
     "story": "LuSoft Studios nació de una creencia simple: el software debe sentirse tan refinado como los problemas que resuelve. Nombrado en honor a Luis y construido sobre pasión por la excelencia en ingeniería, colaboramos con equipos ambiciosos para convertir ideas complejas en productos digitales elegantes.",
     "storyExtended": "Ya sea lanzando un nuevo emprendimiento o modernizando sistemas legacy, aportamos la misma dedicación a cada línea de código — comunicación transparente, entrega iterativa y resultados medibles.",
-    "entityStatement": "LuSoft Studios es una empresa de desarrollo de software a medida que ofrece desarrollo web, aplicaciones móviles, infraestructura cloud y automatización con IA a clientes en todo el mundo.",
+    "entityStatement": "LuSoft Studios es una empresa de desarrollo de software a medida que ofrece desarrollo web, aplicaciones móviles, infraestructura cloud, automatización con IA y gestión de redes sociales a clientes en todo el mundo.",
+    "timelineTitle": "Nuestra historia",
+    "timeline": {
+      "origin": {
+        "title": "Una creencia simple",
+        "description": "El software debe sentirse tan refinado como los problemas que resuelve. LuSoft Studios nació para convertir ideas complejas en productos digitales elegantes."
+      },
+      "approach": {
+        "title": "Colaboración, no entregas aisladas",
+        "description": "Nos integramos con tu equipo — comunicación transparente, entrega iterativa y visibilidad semanal desde el kickoff hasta el lanzamiento."
+      },
+      "mission": {
+        "title": "Resultados medibles",
+        "description": "Ya sea lanzando un emprendimiento o modernizando sistemas legacy, aportamos la misma dedicación a cada línea de código."
+      }
+    },
     "valuesTitle": "Nuestros Valores",
     "values": {
       "craft": {
@@ -167,7 +219,10 @@
     "founderBio": "Luis fundó LuSoft Studios para aportar ingeniería disciplinada y pensamiento de producto a cada proyecto. Con experiencia en desarrollo web full-stack, apps móviles y sistemas cloud, lidera la misión del estudio de construir software del que los clientes estén orgullosos.",
     "founderLinkedIn": "Conectar en LinkedIn",
     "teamTitle": "El Estudio",
-    "teamPlaceholder": "Un equipo enfocado de ingenieros, diseñadores y estrategas — listos para construir tu próximo capítulo."
+    "teamPlaceholder": "Un equipo enfocado de ingenieros, diseñadores y estrategas — listos para construir tu próximo capítulo.",
+    "ctaTitle": "Construyamos algo juntos",
+    "ctaText": "Cuéntanos sobre tu proyecto — nos encantaría saber en qué estás trabajando.",
+    "ctaButton": "Agendar llamada de descubrimiento"
   },
   "contact": {
     "label": "Contacto",
@@ -176,6 +231,8 @@
     "emailLabel": "Email",
     "phoneLabel": "Teléfono",
     "locationLabel": "Ubicación",
+    "locationValue": "Costa Rica · Atendemos en todo el país y Latinoamérica",
+    "whatsappLabel": "WhatsApp",
     "form": {
       "name": "Nombre Completo",
       "namePlaceholder": "María García",
@@ -192,6 +249,7 @@
         "mobile": "App Móvil",
         "cloud": "Cloud / DevOps",
         "ai": "IA / Automatización",
+        "social": "Redes Sociales y Contenido",
         "other": "Otro"
       },
       "timeline": "Plazo",
@@ -304,7 +362,11 @@
   },
   "footer": {
     "tagline": "Ingeniería del software del mañana, hoy.",
-    "rights": "Todos los derechos reservados."
+    "rights": "Todos los derechos reservados.",
+    "navHeading": "Explorar",
+    "guidesHeading": "Guías",
+    "servicesHeading": "Servicios",
+    "contactHeading": "Contacto"
   },
   "portfolio": {
     "label": "Nuestro Trabajo",
@@ -356,7 +418,11 @@
   },
   "stickyCta": {
     "label": "¿Listo para construir?",
-    "button": "Agendar llamada de descubrimiento"
+    "button": "Cotización",
+    "whatsapp": "WhatsApp"
+  },
+  "whatsapp": {
+    "label": "Chatear por WhatsApp con LuSoft Studios"
   },
   "blog": {
     "label": "Insights",

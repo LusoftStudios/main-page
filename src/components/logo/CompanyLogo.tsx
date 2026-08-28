@@ -43,11 +43,11 @@ export function CompanyLogo({
             width="44"
             height="44"
             rx="10"
-            stroke="#553c9a"
+            stroke="#4F46E5"
             strokeWidth="1.5"
-            fill={isLight ? "#1c1917" : "#f7f4ef"}
+            fill={isLight ? "#171A22" : "#FFFFFF"}
           />
-          <path d="M13 11h8v18h14v8H13L21 29Z" fill="#553c9a" />
+          <path d="M13 11h8v18h14v8H13L21 29Z" fill="#4F46E5" />
         </svg>
       </div>
       {showWordmark && (
@@ -64,7 +64,7 @@ export function CompanyLogo({
           <span
             className={cn(
               "text-[10px] uppercase tracking-[0.2em]",
-              isLight ? "text-[#a8a29e]" : "text-muted",
+              isLight ? "text-muted-light" : "text-muted",
             )}
           >
             Studios

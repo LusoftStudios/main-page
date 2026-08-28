@@ -14,7 +14,7 @@ export function CtaSection() {
             <h2 className="font-display text-3xl font-bold text-white md:text-4xl">
               {t("ctaTitle")}
             </h2>
-            <p className="mx-auto mt-4 max-w-xl text-[#a8a29e]">{t("ctaText")}</p>
+            <p className="mx-auto mt-4 max-w-xl text-muted-light">{t("ctaText")}</p>
             <Link
               href="/contact"
               className="btn-primary mt-8 px-8 py-3 text-sm"

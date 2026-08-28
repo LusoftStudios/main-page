@@ -8,7 +8,7 @@ import { useState } from "react";
 import { sendContact } from "@/actions/sendContact";
 import { cn } from "@/lib/utils";
 
-const projectTypeKeys = ["web", "mobile", "cloud", "ai", "other"] as const;
+const projectTypeKeys = ["web", "mobile", "cloud", "ai", "social", "other"] as const;
 const timelineKeys = ["asap", "short", "medium", "exploring"] as const;
 const budgetKeys = ["under5k", "5to15k", "15to50k", "over50k", "unsure"] as const;
 
@@ -60,9 +60,9 @@ export function ContactForm() {
 
   const fieldClass = (hasError: boolean) =>
     cn(
-            "w-full rounded-lg border bg-card px-4 py-3 text-sm transition-colors",
-      "border-card-border focus:border-accent focus:outline-none",
-      hasError && "border-red-500",
+      "w-full rounded-lg border bg-card px-4 py-3 text-sm transition-colors",
+      "border-card-border focus:border-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50 focus-visible:ring-offset-2",
+      hasError && "border-red-700",
     );
 
   return (
@@ -87,7 +87,7 @@ export function ContactForm() {
           className={fieldClass(!!errors.name)}
         />
         {errors.name && (
-          <p className="mt-1 text-xs text-red-400">{errors.name.message}</p>
+          <p className="mt-1 text-xs text-red-700">{errors.name.message}</p>
         )}
       </div>
 
@@ -104,7 +104,7 @@ export function ContactForm() {
             className={fieldClass(!!errors.email)}
           />
           {errors.email && (
-            <p className="mt-1 text-xs text-red-400">{errors.email.message}</p>
+            <p className="mt-1 text-xs text-red-700">{errors.email.message}</p>
           )}
         </div>
 
@@ -117,7 +117,7 @@ export function ContactForm() {
             type="tel"
             {...register("phone")}
             placeholder={t("phonePlaceholder")}
-            className="w-full rounded-xl border border-card-border bg-card px-4 py-3 text-sm transition-colors focus:border-accent focus:outline-none"
+            className={fieldClass(false)}
           />
         </div>
       </div>
@@ -174,7 +174,7 @@ export function ContactForm() {
           id="budget"
           {...register("budget")}
           defaultValue=""
-          className="w-full rounded-xl border border-card-border bg-card px-4 py-3 text-sm transition-colors focus:border-accent focus:outline-none"
+          className={fieldClass(false)}
         >
           <option value="">{t("budgetPlaceholder")}</option>
           {budgetKeys.map((key) => (
@@ -197,7 +197,7 @@ export function ContactForm() {
           className={cn(fieldClass(!!errors.message), "resize-none")}
         />
         {errors.message && (
-          <p className="mt-1 text-xs text-red-400">{errors.message.message}</p>
+          <p className="mt-1 text-xs text-red-700">{errors.message.message}</p>
         )}
       </div>
 
@@ -210,12 +210,12 @@ export function ContactForm() {
       </button>
 
       {status === "success" && (
-        <p className="rounded-xl border border-green-500/30 bg-green-500/10 px-4 py-3 text-sm text-green-400">
+        <p className="rounded-xl border border-green-700/30 bg-green-50 px-4 py-3 text-sm text-green-800">
           {t("success")}
         </p>
       )}
       {status === "error" && (
-        <p className="rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-400">
+        <p className="rounded-xl border border-red-700/30 bg-red-50 px-4 py-3 text-sm text-red-700">
           {t("error")}
         </p>
       )}

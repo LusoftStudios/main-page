@@ -8,6 +8,7 @@ import { siteConfig } from "@/lib/site-config";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { StickyContactCta } from "@/components/layout/StickyContactCta";
+import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import "../globals.css";
 
 const geistSans = Geist({
@@ -82,6 +83,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           <main className="flex-1">{children}</main>
           <Footer />
           <StickyContactCta />
+          <WhatsAppButton />
         </NextIntlClientProvider>
       </body>
     </html>

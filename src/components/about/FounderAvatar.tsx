@@ -1,5 +1,8 @@
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
-import { hasFounderPhoto } from "@/lib/founder";
+import { FOUNDER_PHOTO_PATH } from "@/lib/founder";
 import { cn } from "@/lib/utils";
 
 type FounderAvatarProps = {
@@ -9,6 +12,8 @@ type FounderAvatarProps = {
 };
 
 export function FounderAvatar({ name, className, size = 80 }: FounderAvatarProps) {
+  const [imageError, setImageError] = useState(false);
+
   const initials = name
     .split(" ")
     .map((part) => part[0])
@@ -16,14 +21,15 @@ export function FounderAvatar({ name, className, size = 80 }: FounderAvatarProps
     .slice(0, 2)
     .toUpperCase();
 
-  if (hasFounderPhoto()) {
+  if (!imageError) {
     return (
       <Image
-        src="/team/luis.jpg"
+        src={FOUNDER_PHOTO_PATH}
         alt={name}
         width={size}
         height={size}
-        className={cn("rounded-2xl object-cover", className)}
+        onError={() => setImageError(true)}
+        className={cn("rounded-2xl object-cover object-top", className)}
       />
     );
   }

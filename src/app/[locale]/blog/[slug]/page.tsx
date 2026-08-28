@@ -72,7 +72,7 @@ export default async function BlogPostPage({ params }: Props) {
           }),
         ]}
       />
-      <article className="pt-32 pb-24">
+      <article className="pt-10 pb-24">
         <div className="mx-auto max-w-3xl px-4 md:px-6">
           <Breadcrumbs
             locale={locale}
@@ -114,7 +114,10 @@ export default async function BlogPostPage({ params }: Props) {
                 {related.map((r) => (
                   <li key={r.slug}>
                     <Link
-                      href={`/blog/${r.slug}`}
+                      href={{
+                        pathname: "/blog/[slug]",
+                        params: { slug: r.slug },
+                      }}
                       className="text-accent transition-colors hover:text-foreground"
                     >
                       {r.title}

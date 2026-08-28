@@ -17,7 +17,10 @@ export function BlogCard({ post, readLabel, minLabel }: BlogCardProps) {
 
   return (
     <Reveal>
-      <Link href={`/blog/${post.slug}`} className="block h-full">
+      <Link
+        href={{ pathname: "/blog/[slug]", params: { slug: post.slug } }}
+        className="group block h-full"
+      >
         <GlowCard className="flex h-full flex-col">
           <time dateTime={post.date} className="text-xs text-muted">
             {formattedDate}

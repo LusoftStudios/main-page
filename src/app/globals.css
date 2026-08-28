@@ -1,21 +1,22 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f0ece6;
-  --foreground: #1c1917;
-  --muted: #6b6560;
-  --muted-light: #a8a29e;
-  --card: #f7f4ef;
-  --card-border: #d9d2c8;
-  --border-strong: #c9bfb4;
-  --accent: #553c9a;
-  --accent-dark: #44337a;
-  --accent-subtle: #ddd6e8;
-  --accent-glow: rgba(85, 60, 154, 0.1);
-  --surface: #e8e3db;
-  --surface-dark: #1c1917;
-  --wood: #9a8575;
-  --wood-subtle: #e0d8cf;
+  --background: #f8f9fc;
+  --background-secondary: #f1f3f8;
+  --foreground: #171a22;
+  --muted: #626979;
+  --muted-light: #949aac;
+  --card: #ffffff;
+  --card-border: #e1e4ea;
+  --border-strong: #e1e4ea;
+  --accent: #4f46e5;
+  --accent-dark: #4038c7;
+  --accent-subtle: #e9e8ff;
+  --accent-glow: rgba(79, 70, 229, 0.1);
+  --surface: #f1f3f8;
+  --surface-dark: #171a22;
+  --wood: #626979;
+  --wood-subtle: #e1e4ea;
 }
 
 @theme inline {
@@ -110,11 +111,11 @@ body {
 .section-dark {
   --section-fade-from: var(--surface-dark);
   background: var(--surface-dark);
-  color: #f0ece6;
+  color: var(--background);
 }
 
 .section-dark .text-muted {
-  color: #a8a29e;
+  color: var(--muted-light);
 }
 
 .section-content {
@@ -128,8 +129,8 @@ body {
   border: 1px solid var(--card-border);
   border-radius: 0.75rem;
   box-shadow:
-    0 1px 2px rgba(28, 25, 23, 0.03),
-    0 4px 16px rgba(28, 25, 23, 0.03);
+    0 1px 2px rgba(23, 26, 34, 0.03),
+    0 4px 16px rgba(23, 26, 34, 0.03);
   transition:
     border-color 0.3s ease,
     box-shadow 0.3s ease;
@@ -138,8 +139,8 @@ body {
 .enterprise-card:hover {
   border-color: var(--border-strong);
   box-shadow:
-    0 2px 4px rgba(28, 25, 23, 0.04),
-    0 8px 24px rgba(28, 25, 23, 0.04);
+    0 2px 4px rgba(23, 26, 34, 0.04),
+    0 8px 24px rgba(23, 26, 34, 0.04);
 }
 
 /* Legacy alias during migration */
@@ -148,27 +149,61 @@ body {
   border: 1px solid var(--card-border);
   border-radius: 0.75rem;
   box-shadow:
-    0 1px 2px rgba(28, 25, 23, 0.03),
-    0 4px 16px rgba(28, 25, 23, 0.03);
+    0 1px 2px rgba(23, 26, 34, 0.03),
+    0 4px 16px rgba(23, 26, 34, 0.03);
   transition:
     border-color 0.3s ease,
     box-shadow 0.3s ease;
-}
-
-.glow-border::before {
-  display: none;
-}
-
-.glow-border:hover::before {
-  display: none;
 }
 
 .text-accent-word {
   color: var(--accent);
 }
 
-.text-gradient {
-  color: var(--accent);
+@keyframes hero-float-a {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0);
+  }
+}
+
+@keyframes hero-float-b {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, 10px, 0) rotate(3deg);
+  }
+}
+
+@keyframes hero-float-c {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(4px, -8px, 0);
+  }
+}
+
+.hero-float-a {
+  animation: hero-float-a 6s ease-in-out infinite;
+}
+
+.hero-float-b {
+  animation: hero-float-b 7.5s ease-in-out infinite;
+}
+
+.hero-float-c {
+  animation: hero-float-c 8s ease-in-out infinite;
+}
+
+.hero-float-d {
+  animation: hero-float-a 9s ease-in-out infinite 0.8s;
 }
 
 /* Buttons */
@@ -204,8 +239,9 @@ body {
 }
 
 .btn-secondary:hover {
-  border-color: var(--accent);
-  color: var(--accent);
+  background: var(--surface);
+  border-color: var(--card-border);
+  color: var(--foreground);
 }
 
 .eyebrow {
@@ -219,10 +255,6 @@ body {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--accent-dark);
-}
-
-.grid-bg {
-  display: none;
 }
 
 :focus-visible {

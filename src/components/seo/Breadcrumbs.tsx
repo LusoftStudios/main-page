@@ -1,6 +1,9 @@
+import type { ComponentProps } from "react";
 import { Link } from "@/i18n/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema } from "@/lib/seo/schema";
+
+type LinkHref = ComponentProps<typeof Link>["href"];
 
 type BreadcrumbItem = {
   label: string;
@@ -40,7 +43,7 @@ export function Breadcrumbs({ locale, items }: BreadcrumbsProps) {
                   </span>
                 ) : (
                   <Link
-                    href={item.href}
+                    href={item.href as LinkHref}
                     className="transition-colors hover:text-accent"
                   >
                     {item.label}

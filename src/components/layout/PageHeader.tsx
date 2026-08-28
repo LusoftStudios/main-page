@@ -8,7 +8,7 @@ type PageHeaderProps = {
 
 export function PageHeader({ label, title, subtitle }: PageHeaderProps) {
   return (
-    <section className="border-b border-card-border bg-card pt-28 pb-14 md:pb-16">
+    <section className="border-b border-card-border bg-card pt-8 pb-14 md:pt-10 md:pb-16">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <ScrollReveal>
           <p className="eyebrow">{label}</p>

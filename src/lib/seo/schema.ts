@@ -18,7 +18,14 @@ export function organizationSchema(locale: string) {
     description: siteConfig.description,
     email: siteConfig.email,
     telephone: siteConfig.phone,
-    areaServed: siteConfig.areaServed,
+    address: {
+      "@type": "PostalAddress",
+      addressCountry: "CR",
+    },
+    areaServed: siteConfig.areaServed.map((name) => ({
+      "@type": "Country",
+      name,
+    })),
     founder: {
       "@type": "Person",
       name: siteConfig.founder.name,
@@ -51,7 +58,7 @@ export function websiteSchema(locale: string) {
 
 export function serviceSchemas(
   locale: string,
-  items: { name: string; description: string }[],
+  items: { id: string; name: string; description: string }[],
 ) {
   return items.map((item) => ({
     "@context": "https://schema.org",
@@ -60,7 +67,7 @@ export function serviceSchemas(
     description: item.description,
     provider: { "@id": `${siteConfig.url}/#organization` },
     areaServed: siteConfig.areaServed,
-    url: `${siteConfig.url}/${locale}/services`,
+    url: `${siteConfig.url}/${locale}/services/${item.id}`,
   }));
 }
 
@@ -93,7 +100,6 @@ export function breadcrumbSchema(locale: string, items: BreadcrumbItem[]) {
 }
 
 export function personSchema() {
-  const image = getFounderImageUrl();
   return {
     "@context": "https://schema.org",
     "@type": "Person",
@@ -101,15 +107,16 @@ export function personSchema() {
     jobTitle: siteConfig.founder.role,
     worksFor: { "@id": `${siteConfig.url}/#organization` },
     sameAs: Object.values(siteConfig.social).filter(Boolean),
-    ...(image ? { image } : {}),
+    image: getFounderImageUrl(),
     url: siteConfig.social.linkedin || siteConfig.url,
   };
 }
 
 export function getServiceSchemaItems(
   t: (key: string) => string,
-): { name: string; description: string }[] {
+): { id: string; name: string; description: string }[] {
   return services.map((s) => ({
+    id: s.id,
     name: t(`items.${s.id}.title`),
     description: t(`items.${s.id}.description`),
   }));

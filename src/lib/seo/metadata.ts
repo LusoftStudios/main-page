@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { siteConfig } from "@/lib/site-config";
 import { pageMarkdownUrl } from "@/lib/llms/paths";
+import { localizedAlternates, localizedPageUrl } from "@/lib/seo/urls";
+import type { ServiceId } from "@/lib/site-config";
 
 export type SeoPagePath =
   | ""
@@ -12,36 +14,35 @@ export type SeoPagePath =
   | "/blog"
   | "/portfolio";
 
-export async function generatePageMetadata(
+function baseMetadata(
   locale: string,
-  namespace: string,
-  path: SeoPagePath,
-): Promise<Metadata> {
-  const t = await getTranslations({ locale, namespace });
-  const url = `${siteConfig.url}/${locale}${path}`;
-  const markdownPath = path === "" ? "home" : path.slice(1);
-
+  title: string,
+  description: string,
+  keywords: string,
+  url: string,
+  languages: Record<string, string>,
+  markdownPath?: string,
+): Metadata {
   return {
-    title: t("title"),
-    description: t("description"),
-    keywords: t("keywords"),
+    title,
+    description,
+    keywords,
     authors: [{ name: siteConfig.founder.name, url: siteConfig.url }],
     creator: siteConfig.name,
     publisher: siteConfig.name,
     alternates: {
       canonical: url,
       languages: {
-        en: `${siteConfig.url}/en${path}`,
-        es: `${siteConfig.url}/es${path}`,
-        "x-default": `${siteConfig.url}/en${path}`,
+        ...languages,
+        "x-default": languages.en ?? url,
       },
-      types: {
-        "text/markdown": pageMarkdownUrl(locale, markdownPath),
-      },
+      ...(markdownPath
+        ? { types: { "text/markdown": pageMarkdownUrl(locale, markdownPath) } }
+        : {}),
     },
     openGraph: {
-      title: t("title"),
-      description: t("description"),
+      title,
+      description,
       url,
       siteName: siteConfig.name,
       locale: locale === "es" ? "es_ES" : "en_US",
@@ -58,8 +59,8 @@ export async function generatePageMetadata(
     },
     twitter: {
       card: "summary_large_image",
-      title: t("title"),
-      description: t("description"),
+      title,
+      description,
       images: [`${siteConfig.url}/og-image`],
     },
     robots: {
@@ -73,4 +74,52 @@ export async function generatePageMetadata(
       },
     },
   };
+}
+
+export async function generatePageMetadata(
+  locale: string,
+  namespace: string,
+  path: SeoPagePath,
+): Promise<Metadata> {
+  const t = await getTranslations({ locale, namespace });
+  const markdownPath = path === "" ? "home" : path.slice(1);
+  const url = `${siteConfig.url}/${locale}${path}`;
+
+  return baseMetadata(
+    locale,
+    t("title"),
+    t("description"),
+    t("keywords"),
+    url,
+    {
+      en: `${siteConfig.url}/en${path}`,
+      es: `${siteConfig.url}/es${path}`,
+    },
+    markdownPath,
+  );
+}
+
+export async function generateServiceMetadata(
+  locale: string,
+  serviceId: ServiceId,
+): Promise<Metadata> {
+  const t = await getTranslations({
+    locale,
+    namespace: `metadata.servicePages.${serviceId}`,
+  });
+  const href = {
+    pathname: "/services/[slug]",
+    params: { slug: serviceId },
+  } as const;
+  const url = localizedPageUrl(locale, href);
+
+  return baseMetadata(
+    locale,
+    t("title"),
+    t("description"),
+    t("keywords"),
+    url,
+    localizedAlternates(href),
+    `services/${serviceId}`,
+  );
 }

@@ -1,11 +1,11 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { CompanyLogo } from "@/components/logo/CompanyLogo";
-import { siteConfig } from "@/lib/site-config";
+import { siteConfig, services } from "@/lib/site-config";
+import { LANDING_IDS, LANDING_ROUTE_BY_ID } from "@/lib/landings";
 
 const footerLinks = [
   { href: "/", key: "home" },
-  { href: "/services", key: "services" },
   { href: "/portfolio", key: "portfolio" },
   { href: "/blog", key: "blog" },
   { href: "/about", key: "about" },
@@ -16,70 +16,113 @@ const footerLinks = [
 export function Footer() {
   const t = useTranslations("nav");
   const tf = useTranslations("footer");
+  const ts = useTranslations("services.items");
+  const tl = useTranslations("landings");
   const year = new Date().getFullYear();
 
   return (
-    <footer className="mt-auto border-t border-white/10 bg-surface-dark text-[#f0ece6]">
-      <div className="mx-auto max-w-6xl px-4 py-14 md:px-6">
-        <div className="grid gap-10 md:grid-cols-3">
-          <div className="space-y-4">
+    <footer className="mt-auto border-t border-white/10 bg-surface-dark text-background">
+      <div className="mx-auto max-w-6xl px-4 pt-14 pb-24 md:px-6 md:py-14">
+        <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-16">
+          <div className="max-w-xs shrink-0 space-y-4">
             <CompanyLogo size="md" variant="light" />
-            <p className="max-w-xs text-sm text-[#a8a29e]">{tf("tagline")}</p>
+            <p className="text-sm text-muted-light">{tf("tagline")}</p>
           </div>
 
-          <div>
-            <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-[#a8a29e]">
-              Navigation
-            </h3>
-            <ul className="space-y-2">
-              {footerLinks.map(({ href, key }) => (
-                <li key={key}>
+          <div className="flex flex-col gap-10 sm:flex-row sm:flex-wrap sm:gap-x-10 lg:gap-x-12">
+            <div className="shrink-0">
+              <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-muted-light">
+                {tf("navHeading")}
+              </h3>
+              <ul className="space-y-2">
+                {footerLinks.map(({ href, key }) => (
+                  <li key={key}>
+                    <Link
+                      href={href}
+                      className="text-sm text-muted-light transition-colors hover:text-white"
+                    >
+                      {t(key)}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="shrink-0">
+              <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-muted-light">
+                {tf("servicesHeading")}
+              </h3>
+              <ul className="space-y-2">
+                {services.map((service) => (
+                  <li key={service.id}>
                   <Link
-                    href={href}
-                    className="text-sm text-[#c9bfb4] transition-colors hover:text-white"
+                    href={{
+                      pathname: "/services/[slug]",
+                      params: { slug: service.id },
+                    }}
+                    className="text-sm text-muted-light transition-colors hover:text-white"
                   >
-                    {t(key)}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
+                      {ts(`${service.id}.title`)}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
 
-          <div>
-            <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-[#a8a29e]">
-              Contact
-            </h3>
-            <ul className="space-y-2 text-sm text-[#c9bfb4]">
-              <li>
-                <a
-                  href={`mailto:${siteConfig.email}`}
-                  className="transition-colors hover:text-white"
-                >
-                  {siteConfig.email}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={siteConfig.phoneHref}
-                  className="transition-colors hover:text-white"
-                >
-                  {siteConfig.phone}
-                </a>
-              </li>
-              <li>{siteConfig.location}</li>
-              {siteConfig.social.linkedin && (
+            <div className="shrink-0">
+              <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-muted-light">
+                {tf("guidesHeading")}
+              </h3>
+              <ul className="space-y-2">
+                {LANDING_IDS.map((landingId) => (
+                  <li key={landingId}>
+                    <Link
+                      href={LANDING_ROUTE_BY_ID[landingId]}
+                      className="text-sm text-muted-light transition-colors hover:text-white"
+                    >
+                      {tl(`${landingId}.footerLabel`)}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="shrink-0">
+              <h3 className="mb-4 text-xs font-semibold uppercase tracking-wider text-muted-light">
+                {tf("contactHeading")}
+              </h3>
+              <ul className="space-y-2 text-sm text-muted-light">
                 <li>
                   <a
-                    href={siteConfig.social.linkedin}
-                    rel="noopener noreferrer"
-                    target="_blank"
+                    href={`mailto:${siteConfig.email}`}
                     className="transition-colors hover:text-white"
                   >
-                    LinkedIn
+                    {siteConfig.email}
                   </a>
                 </li>
-              )}
-            </ul>
+                <li>
+                  <a
+                    href={siteConfig.phoneHref}
+                    className="transition-colors hover:text-white"
+                  >
+                    {siteConfig.phone}
+                  </a>
+                </li>
+                <li>{siteConfig.location}</li>
+                {siteConfig.social.linkedin && (
+                  <li>
+                    <a
+                      href={siteConfig.social.linkedin}
+                      rel="noopener noreferrer"
+                      target="_blank"
+                      className="transition-colors hover:text-white"
+                    >
+                      LinkedIn
+                    </a>
+                  </li>
+                )}
+              </ul>
+            </div>
           </div>
         </div>
 

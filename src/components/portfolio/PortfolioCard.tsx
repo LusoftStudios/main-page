@@ -1,5 +1,4 @@
 import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
 import { GlowCard, Reveal } from "@/components/animations/Reveal";
 import type { PortfolioProject } from "@/lib/portfolio";
 
@@ -90,9 +89,11 @@ function FeaturedPortfolioCard({
               </span>
             ))}
           </div>
-          <p className="mt-6 text-sm font-medium text-accent">
-            {isExternal ? t("viewLive") : t("viewProject")} →
-          </p>
+          {isExternal && (
+            <p className="mt-6 text-sm font-medium text-accent">
+              {t("viewLive")} →
+            </p>
+          )}
         </div>
       </div>
     </GlowCard>
@@ -111,11 +112,7 @@ function FeaturedPortfolioCard({
     );
   }
 
-  return (
-    <Link href="/portfolio" className="group block">
-      {content}
-    </Link>
-  );
+  return content;
 }
 
 export function PortfolioCard({ project, featured }: PortfolioCardProps) {
@@ -155,9 +152,11 @@ export function PortfolioCard({ project, featured }: PortfolioCardProps) {
             </span>
           ))}
         </div>
-        <p className="mt-4 text-xs font-medium text-accent">
-          {isExternal ? t("viewLive") : t("viewProject")} →
-        </p>
+        {isExternal && (
+          <p className="mt-4 text-xs font-medium text-accent">
+            {t("viewLive")} →
+          </p>
+        )}
       </div>
     </GlowCard>
   );
@@ -174,9 +173,7 @@ export function PortfolioCard({ project, featured }: PortfolioCardProps) {
           {card}
         </a>
       ) : (
-        <Link href="/portfolio" className="block h-full">
-          {card}
-        </Link>
+        card
       )}
     </Reveal>
   );

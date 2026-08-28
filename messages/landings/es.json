@@ -1,0 +1,186 @@
+{
+  "createWebsiteCr": {
+    "metadata": {
+      "title": "Crear Página Web en Costa Rica | LuSoft Studios",
+      "description": "Desarrollo de páginas web profesionales en Costa Rica. Sitios optimizados para Google, móvil y conversiones. Cotización gratis con LuSoft Studios.",
+      "keywords": "crear pagina web costa rica, desarrollo web costa rica, pagina web profesional, pagina web para negocios costa rica"
+    },
+    "label": "Desarrollo Web",
+    "breadcrumb": "Crear página web",
+    "footerLabel": "Crear página web",
+    "title": "Crea una página web profesional para tu negocio en Costa Rica",
+    "subtitle": "Diseñamos y construimos sitios rápidos, optimizados para Google y pensados para convertir visitas en clientes.",
+    "intro": "Ya sea que tengas un negocio local, un consultorio o una startup en crecimiento, tu página web suele ser la primera impresión que reciben tus clientes. En LuSoft Studios creamos sitios web a medida en Costa Rica con tecnología moderna, mensaje claro y SEO desde el día uno — para que aparezcas cuando la gente busca lo que ofrecés.",
+    "benefitsTitle": "Por qué invertir en una web profesional",
+    "benefits": {
+      "one": { "title": "Aparecer en Google", "description": "Estructuramos tu sitio para búsqueda local y orgánica, para que clientes en Costa Rica te encuentren." },
+      "two": { "title": "Funciona en cualquier dispositivo", "description": "Diseño responsive que se ve bien en celular, tablet y computadora — donde viene la mayoría del tráfico." },
+      "three": { "title": "Rápida y confiable", "description": "Construida con Next.js y hosting moderno para buena velocidad, mejor posicionamiento y imagen profesional." },
+      "four": { "title": "Tuya para crecer", "description": "Sin atarte a un constructor. El sitio es tuyo y podés agregar funciones, páginas o integraciones cuando lo necesités." }
+    },
+    "processTitle": "Cómo creamos tu página web",
+    "processSubtitle": "Un proceso claro desde la primera llamada hasta el lanzamiento — normalmente 3 a 8 semanas según el alcance.",
+    "process": {
+      "one": { "title": "Llamada de descubrimiento", "description": "Conocemos tu negocio, objetivos y qué necesitás que haga el sitio." },
+      "two": { "title": "Diseño y contenido", "description": "Wireframes y dirección visual alineados a tu marca, con rondas de revisión hasta tu aprobación." },
+      "three": { "title": "Desarrollo", "description": "Construimos con código limpio, SEO básico, formularios de contacto y analítica lista." },
+      "four": { "title": "Revisión y pruebas", "description": "Probás en staging en distintos dispositivos; corregimos antes del lanzamiento." },
+      "five": { "title": "Lanzamiento", "description": "Dominio, SSL, Google Search Console y documentación de entrega." }
+    },
+    "pricingTitle": "¿Cuánto cuesta una página web en Costa Rica?",
+    "pricingBody": "Un sitio web profesional para negocios suele partir de $800–$2,500 USD según páginas, complejidad del diseño y funciones (blog, reservas, e-commerce, bilingüe). Damos cotización fija después de la llamada inicial — sin sorpresas. El pago puede dividirse por hitos del proyecto.",
+    "faq": {
+      "label": "Preguntas frecuentes",
+      "title": "Dudas comunes sobre crear una página web",
+      "items": {
+        "one": { "question": "¿Cuánto tarda en hacerse una página web?", "answer": "La mayoría de sitios para negocios tardan de 3 a 8 semanas desde el inicio hasta el lanzamiento. Landing pages simples pueden ser más rápidas; sitios grandes con funciones custom tardan más." },
+        "two": { "question": "¿Necesito WordPress o Wix?", "answer": "No necesariamente. Construimos en código (Next.js) para mejor velocidad, SEO y flexibilidad. Si necesitás editar contenido vos mismo, podemos integrar un CMS sencillo." },
+        "three": { "question": "¿Mi sitio va a salir en Google?", "answer": "Configuramos SEO técnico, sitemaps y Search Console. El posicionamiento también depende de tu contenido, competencia y marketing — te damos una base sólida." },
+        "four": { "question": "¿Trabajan con negocios fuera del GAM?", "answer": "Sí. Trabajamos en remoto con clientes en todo Costa Rica y Latinoamérica. Las reuniones son por videollamada." },
+        "five": { "question": "¿Qué incluye la cotización?", "answer": "Diseño, desarrollo, optimización móvil, SEO básico, formulario de contacto y soporte de lanzamiento. Hosting y dominio son costos recurrentes aparte que podemos asesorar." }
+      }
+    },
+    "ctaTitle": "¿Listo para crear tu página web?",
+    "ctaText": "Contanos sobre tu negocio y recibí una cotización gratis sin compromiso.",
+    "ctaButton": "Solicitar cotización",
+    "ctaWhatsapp": "Escribir por WhatsApp"
+  },
+  "mobileAppCr": {
+    "metadata": {
+      "title": "Desarrollo de Apps Móviles en Costa Rica | LuSoft Studios",
+      "description": "Desarrollo de apps iOS y Android a medida en Costa Rica. De la idea a la tienda — LuSoft Studios construye apps para negocios y emprendedores.",
+      "keywords": "desarrollo app movil costa rica, crear app movil, app iOS Android costa rica, empresa desarrollo apps"
+    },
+    "label": "Apps Móviles",
+    "breadcrumb": "Desarrollo de apps",
+    "footerLabel": "Apps móviles",
+    "title": "Desarrollo de aplicaciones móviles para tu negocio en Costa Rica",
+    "subtitle": "Convertí tu idea en una app real en iOS y Android — con un equipo que maneja diseño, desarrollo y lanzamiento.",
+    "intro": "Cada vez más clientes esperan interactuar con negocios por apps: pedidos, reservas, seguimiento o acceso a servicios. Ayudamos a empresas y emprendedores en Costa Rica a crear aplicaciones móviles rápidas, intuitivas y listas para App Store y Google Play.",
+    "benefitsTitle": "Por qué crear una app a medida",
+    "benefits": {
+      "one": { "title": "Llegá al cliente en su celular", "description": "Notificaciones, acceso offline y una experiencia nativa donde la gente pasa el tiempo." },
+      "two": { "title": "Automatizá operaciones", "description": "Reemplazá Excel y el caos de WhatsApp con flujos, dashboards e integraciones." },
+      "three": { "title": "Diferenciate de la competencia", "description": "Una app pulida transmite profesionalismo y genera confianza." },
+      "four": { "title": "Escalá cuando estés listo", "description": "Arquitectura pensada para crecer — más funciones, usuarios y plataformas sin empezar de cero." }
+    },
+    "processTitle": "Nuestro proceso de desarrollo de apps",
+    "processSubtitle": "Del concepto a la tienda — estructurado, transparente y colaborativo.",
+    "process": {
+      "one": { "title": "Definir el producto", "description": "Aclaramos usuarios, funciones clave y alcance del MVP para lanzar inteligente." },
+      "two": { "title": "Diseño UX y UI", "description": "Flujos y pantallas pensados para uso real — no solo mockups bonitos." },
+      "three": { "title": "Construcción e integración", "description": "React Native o desarrollo nativo con APIs, auth y backend según se necesite." },
+      "four": { "title": "Pruebas en dispositivos", "description": "QA en iOS y Android antes de que tus usuarios vean algo." },
+      "five": { "title": "Publicación y soporte", "description": "Envío a App Store y Play Store, más correcciones e iteraciones post-lanzamiento." }
+    },
+    "pricingTitle": "¿Cuánto cuesta una app móvil?",
+    "pricingBody": "Un MVP enfocado suele partir de $5,000–$15,000 USD según funciones, plataformas y complejidad del backend. Definimos el alcance con honestidad en la fase de descubrimiento y cotizamos por hitos fijos. Muchos clientes empiezan con un MVP y crecen según feedback.",
+    "faq": {
+      "label": "Preguntas frecuentes",
+      "title": "Preguntas sobre crear una app móvil",
+      "items": {
+        "one": { "question": "¿Necesito apps separadas para iOS y Android?", "answer": "Muchas veces una app multiplataforma (React Native) cubre ambas tiendas con eficiencia. El desarrollo nativo tiene sentido para necesidades específicas de rendimiento." },
+        "two": { "question": "Solo tengo una idea — ¿pueden ayudarme?", "answer": "Sí. Ayudamos a afinar la idea, definir un MVP y estimar tiempo y presupuesto antes de programar." },
+        "three": { "question": "¿Cuánto tarda el desarrollo?", "answer": "Un MVP típico toma de 8 a 16 semanas. Apps complejas con muchas integraciones tardan más." },
+        "four": { "question": "¿Publican en la App Store por mí?", "answer": "Sí. Manejamos assets, envío a tiendas y te guiamos con la cuenta de desarrollador si hace falta." },
+        "five": { "question": "¿La app puede conectarse a mis sistemas actuales?", "answer": "Normalmente sí — integramos con APIs, bases de datos, pasarelas de pago y herramientas que ya usás." }
+      }
+    },
+    "ctaTitle": "Construyamos tu app",
+    "ctaText": "Compartí tu idea y recibí un plan claro y cotización.",
+    "ctaButton": "Solicitar cotización",
+    "ctaWhatsapp": "Escribir por WhatsApp"
+  },
+  "socialMediaCr": {
+    "metadata": {
+      "title": "Administración de Redes Sociales en Costa Rica | LuSoft Studios",
+      "description": "Creación y gestión de contenido para redes sociales en Costa Rica. Instagram, Facebook, LinkedIn — creamos, programamos y publicamos por vos.",
+      "keywords": "administracion redes sociales costa rica, community manager costa rica, gestion redes sociales, manejo instagram negocio"
+    },
+    "label": "Redes Sociales",
+    "breadcrumb": "Administración de redes",
+    "footerLabel": "Redes sociales",
+    "title": "Administración de redes sociales y contenido para tu marca en Costa Rica",
+    "subtitle": "Mantené presencia en Instagram, Facebook y LinkedIn sin pasar horas cada día creando y publicando.",
+    "intro": "Las redes sociales constantes generan confianza, traen clientes y mantienen tu marca presente — pero la mayoría de dueños de negocio no tiene tiempo para planificar contenido, diseñar publicaciones y publicar cada semana. LuSoft Studios se encarga de la gestión orgánica: estrategia, copy, visuales, programación y publicación. Vos revisás; nosotros mantenemos el calendario lleno.",
+    "benefitsTitle": "Qué incluye",
+    "benefits": {
+      "one": { "title": "Publicación constante", "description": "Calendario de contenido para que tus perfiles estén activos aunque estés ocupado con el negocio." },
+      "two": { "title": "Contenido alineado a tu marca", "description": "Gráficos y textos con tu voz, colores y audiencia — no plantillas genéricas." },
+      "three": { "title": "Formato por plataforma", "description": "Stories, reels, carruseles y posts con el tamaño y formato correcto para cada red." },
+      "four": { "title": "Tiempo para tu negocio", "description": "Enfocate en clientes y operaciones mientras nosotros manejamos el día a día de las redes." }
+    },
+    "processTitle": "Cómo administramos tus redes",
+    "processSubtitle": "Flujo simple — vos controlás las aprobaciones.",
+    "process": {
+      "one": { "title": "Marca y objetivos", "description": "Conocemos tu audiencia, tono y qué querés lograr con las redes." },
+      "two": { "title": "Plan de contenido", "description": "Calendario mensual con temas, tipos de post y fechas clave para tu negocio." },
+      "three": { "title": "Crear y revisar", "description": "Diseñamos y escribimos; vos aprobás antes de que se publique algo." },
+      "four": { "title": "Programar y publicar", "description": "Las publicaciones salen en los días y horarios correctos en tus canales." },
+      "five": { "title": "Ajustar y mejorar", "description": "Refinamos según lo que funciona y lo que tu negocio necesita después." }
+    },
+    "pricingTitle": "Precios de gestión de redes sociales",
+    "pricingBody": "Paquetes mensuales de contenido orgánico suelen partir de $300–$800 USD según volumen de posts, plataformas y complejidad del diseño. Cotizamos según cuántas publicaciones por semana, qué redes y si necesitás video o solo contenido estático.",
+    "faq": {
+      "label": "Preguntas frecuentes",
+      "title": "FAQ sobre redes sociales",
+      "items": {
+        "one": { "question": "¿Qué plataformas administran?", "answer": "Instagram, Facebook, LinkedIn y TikTok son las más comunes. Nos enfocamos en contenido orgánico y programación — no pauta pagada salvo acuerdo aparte." },
+        "two": { "question": "¿Tengo que darles fotos?", "answer": "Podemos usar tus fotos, stock o crear gráficos simples con tu marca. Una guía corta de marca ayuda a mantener consistencia." },
+        "three": { "question": "¿Cuántas publicaciones al mes?", "answer": "Los paquetes suelen ir de 8 a 20 posts al mes en una o más plataformas. Ajustamos el volumen a tus metas y presupuesto." },
+        "four": { "question": "¿Responden comentarios y mensajes?", "answer": "La gestión de comunidad puede agregarse. Los paquetes estándar se enfocan en creación y publicación de contenido." },
+        "five": { "question": "¿Es solo para empresas grandes?", "answer": "No — trabajamos con negocios locales, profesionales y emprendedores que necesitan presencia constante sin contratar personal completo." }
+      }
+    },
+    "ctaTitle": "Hagamos crecer tu presencia en redes",
+    "ctaText": "Recibí un plan de contenido y cotización mensual para tu negocio.",
+    "ctaButton": "Solicitar cotización",
+    "ctaWhatsapp": "Escribir por WhatsApp"
+  },
+  "websiteCostCr": {
+    "metadata": {
+      "title": "¿Cuánto Cuesta una Página Web en Costa Rica? | LuSoft Studios",
+      "description": "Precios reales de páginas web en Costa Rica: qué afecta el costo, rangos para negocios y cuándo conviene desarrollo a medida. Cotización gratis.",
+      "keywords": "cuanto cuesta pagina web costa rica, precio pagina web, diseño web costa rica, crear pagina web precio"
+    },
+    "label": "Guía de precios",
+    "breadcrumb": "Costo página web",
+    "footerLabel": "Costo página web",
+    "title": "¿Cuánto cuesta una página web en Costa Rica?",
+    "subtitle": "Rangos de precio honestos y qué influye en el costo — para que presupuestes con claridad.",
+    "intro": "Si buscás precios de páginas web en Costa Rica, probablemente viste de todo: plantillas de ₡50,000 hasta cotizaciones de más de $10,000. La verdad es que el costo depende de lo que necesitás que haga el sitio. Esta guía desglosa rangos típicos y cuándo vale la pena invertir en un desarrollo profesional.",
+    "benefitsTitle": "Qué afecta el precio de una web",
+    "benefits": {
+      "one": { "title": "Cantidad de páginas", "description": "Una landing de una página cuesta menos que un sitio con blog, portafolio y áreas de servicios." },
+      "two": { "title": "Diseño custom vs plantilla", "description": "Diseño único y branding llevan más tiempo que adaptar un tema prediseñado." },
+      "three": { "title": "Funciones e integraciones", "description": "Formularios, reservas, pagos, contenido bilingüe, CRM y dashboards suman alcance." },
+      "four": { "title": "SEO y rendimiento", "description": "Un sitio hecho para Google y velocidad es inversión que se paga en visibilidad y conversiones." }
+    },
+    "processTitle": "Rangos de precio típicos en Costa Rica",
+    "processSubtitle": "Cifras orientativas en USD — cada proyecto se cotiza de forma individual.",
+    "process": {
+      "one": { "title": "Landing básica ($400–$900)", "description": "Sitio de una página para una oferta o campaña. Buena para probar una idea o presencia simple." },
+      "two": { "title": "Web para negocios ($800–$2,500)", "description": "Sitio multipágina: inicio, servicios, nosotros, contacto. Diseño custom, móvil y SEO básico." },
+      "three": { "title": "Sitio avanzado ($2,500–$6,000+)", "description": "Blog, bilingüe, integraciones, funciones custom o mayor nivel de diseño." },
+      "four": { "title": "E-commerce y web apps ($5,000+)", "description": "Tiendas online, portales de clientes y productos tipo SaaS — según funciones." },
+      "five": { "title": "Costos recurrentes", "description": "Dominio (~$15/año), hosting (~$10–$50/mes) y mantenimiento o actualizaciones opcionales." }
+    },
+    "pricingTitle": "Wix vs desarrollo profesional",
+    "pricingBody": "Los constructores DIY son más baratos al inicio pero muchas veces cuestan más a largo plazo en tiempo, limitaciones y SEO. Una web profesional en Costa Rica vale la pena cuando necesitás credibilidad, visibilidad en Google, funciones custom o un producto del que te sentís orgulloso. Cotizamos con transparencia — contanos tu presupuesto y metas y te recomendamos el alcance correcto.",
+    "faq": {
+      "label": "Preguntas frecuentes",
+      "title": "FAQ sobre precios de páginas web",
+      "items": {
+        "one": { "question": "¿Por qué varían tanto las cotizaciones?", "answer": "El alcance, profundidad del diseño, tecnología y quién hace el trabajo (freelancer vs agencia) cambian el precio. Compará siempre qué incluye, no solo el número." },
+        "two": { "question": "¿Puedo pagar en colones?", "answer": "Cotizamos en USD; el pago puede acordarse en colones al tipo de cambio del día si preferís." },
+        "three": { "question": "¿Hay cuota mensual?", "answer": "El desarrollo suele ser un pago único por proyecto. Hosting y dominio son costos recurrentes pequeños. Hay planes de mantenimiento opcionales." },
+        "four": { "question": "¿Ofrecen pagos en cuotas?", "answer": "Sí — normalmente dividido en hitos: anticipo, aprobación de diseño y lanzamiento." },
+        "five": { "question": "¿Cómo obtengo una cotización exacta?", "answer": "Agendá una llamada corta o envianos tus requisitos. Respondemos en un día hábil con una propuesta clara." }
+      }
+    },
+    "ctaTitle": "Recibí tu cotización personalizada",
+    "ctaText": "Contanos qué necesitás — te enviamos precio y plazo claros.",
+    "ctaButton": "Solicitar cotización",
+    "ctaWhatsapp": "Escribir por WhatsApp"
+  }
+}

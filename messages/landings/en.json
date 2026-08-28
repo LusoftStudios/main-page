@@ -1,0 +1,186 @@
+{
+  "createWebsiteCr": {
+    "metadata": {
+      "title": "Create a Website in Costa Rica | LuSoft Studios",
+      "description": "Professional website development in Costa Rica. Custom sites optimized for Google, mobile, and conversions. Free quote from LuSoft Studios.",
+      "keywords": "create website Costa Rica, web development Costa Rica, professional website, business website Costa Rica"
+    },
+    "label": "Web Development",
+    "breadcrumb": "Create a website",
+    "footerLabel": "Create a website in CR",
+    "title": "Create a professional website for your business in Costa Rica",
+    "subtitle": "We design and build fast, Google-friendly websites that turn visitors into customers — without templates that hold you back.",
+    "intro": "Whether you run a local shop, a professional practice, or a growing startup, your website is often the first impression clients get. At LuSoft Studios we build custom websites in Costa Rica with modern technology, clear messaging, and SEO from day one — so you show up when people search for what you offer.",
+    "benefitsTitle": "Why choose a professional website",
+    "benefits": {
+      "one": { "title": "Show up on Google", "description": "We structure your site for local and organic search so customers in Costa Rica can find you when they search for your services." },
+      "two": { "title": "Works on every device", "description": "Responsive design that looks sharp on phones, tablets, and desktops — where most of your traffic comes from." },
+      "three": { "title": "Fast and reliable", "description": "Built with Next.js and modern hosting for quick load times, better rankings, and a professional feel." },
+      "four": { "title": "Yours to grow", "description": "No lock-in to a page builder. You own your site and can add features, pages, or integrations as your business scales." }
+    },
+    "processTitle": "How we build your website",
+    "processSubtitle": "A clear process from first call to launch — typically 3 to 8 weeks depending on scope.",
+    "process": {
+      "one": { "title": "Discovery call", "description": "We learn about your business, goals, and what you need the site to do." },
+      "two": { "title": "Design & content", "description": "Wireframes and visual direction aligned with your brand, with review rounds until you approve." },
+      "three": { "title": "Development", "description": "We build your site with clean code, SEO basics, contact forms, and analytics ready." },
+      "four": { "title": "Review & testing", "description": "You test on staging across devices; we fix issues before go-live." },
+      "five": { "title": "Launch", "description": "Domain, SSL, Google Search Console, and handoff documentation." }
+    },
+    "pricingTitle": "How much does a website cost in Costa Rica?",
+    "pricingBody": "A professional business website typically starts around $800–$2,500 USD depending on pages, design complexity, and features (blog, booking, e-commerce, bilingual). We provide a fixed quote after the discovery call — no surprises. Payment can be split across project milestones.",
+    "faq": {
+      "label": "FAQ",
+      "title": "Common questions about creating a website",
+      "items": {
+        "one": { "question": "How long does it take to create a website?", "answer": "Most business websites take 3 to 8 weeks from kickoff to launch. Simpler landing pages can be faster; larger sites with custom features take longer." },
+        "two": { "question": "Do I need WordPress or Wix?", "answer": "Not necessarily. We build in code (Next.js) for better speed, SEO, and flexibility. If you need to edit content yourself, we can integrate a simple CMS." },
+        "three": { "question": "Will my site appear on Google?", "answer": "We set up technical SEO, sitemaps, and Search Console. Ranking also depends on your content, competition, and ongoing marketing — we give you a solid foundation." },
+        "four": { "question": "Can you work with businesses outside San José?", "answer": "Yes. We work remotely with clients across Costa Rica and Latin America. Meetings are by video call." },
+        "five": { "question": "What's included in the quote?", "answer": "Design, development, mobile optimization, basic SEO setup, contact form, and launch support. Hosting and domain are separate ongoing costs we can advise on." }
+      }
+    },
+    "ctaTitle": "Ready to create your website?",
+    "ctaText": "Tell us about your business and get a free, no-obligation quote.",
+    "ctaButton": "Request a quote",
+    "ctaWhatsapp": "Chat on WhatsApp"
+  },
+  "mobileAppCr": {
+    "metadata": {
+      "title": "Mobile App Development in Costa Rica | LuSoft Studios",
+      "description": "Custom iOS and Android app development in Costa Rica. From idea to App Store — LuSoft Studios builds mobile products for businesses and startups.",
+      "keywords": "mobile app development Costa Rica, create mobile app, iOS Android app Costa Rica, app development company"
+    },
+    "label": "Mobile Apps",
+    "breadcrumb": "Mobile app development",
+    "footerLabel": "Mobile apps in CR",
+    "title": "Mobile app development for your business in Costa Rica",
+    "subtitle": "Turn your idea into a real app on iOS and Android — with a team that handles design, development, and launch.",
+    "intro": "More customers expect to interact with businesses through apps: ordering, booking, tracking, or accessing services. We help companies and entrepreneurs in Costa Rica build mobile applications that are fast, intuitive, and ready for the App Store and Google Play.",
+    "benefitsTitle": "Why build a custom mobile app",
+    "benefits": {
+      "one": { "title": "Reach customers on their phone", "description": "Meet users where they spend time — with push notifications, offline access, and a native-feeling experience." },
+      "two": { "title": "Automate your operations", "description": "Replace spreadsheets and WhatsApp chaos with structured workflows, dashboards, and integrations." },
+      "three": { "title": "Stand out from competitors", "description": "A polished app signals professionalism and builds trust with clients and partners." },
+      "four": { "title": "Scale when you're ready", "description": "Architecture built for growth — add features, users, and platforms without starting over." }
+    },
+    "processTitle": "Our app development process",
+    "processSubtitle": "From concept to store listing — structured, transparent, and collaborative.",
+    "process": {
+      "one": { "title": "Define the product", "description": "We clarify users, core features, and MVP scope so you launch smart, not bloated." },
+      "two": { "title": "UX & UI design", "description": "Flows and screens designed for real usage — not just pretty mockups." },
+      "three": { "title": "Build & integrate", "description": "React Native or native development with APIs, auth, and backend as needed." },
+      "four": { "title": "Test on devices", "description": "QA across iOS and Android before your users see anything." },
+      "five": { "title": "Publish & support", "description": "App Store and Play Store submission, plus post-launch fixes and iterations." }
+    },
+    "pricingTitle": "How much does a mobile app cost?",
+    "pricingBody": "A focused MVP app often starts around $5,000–$15,000 USD depending on features, platforms, and backend complexity. We scope honestly in the discovery phase and quote fixed milestones. Many clients start with an MVP and expand based on user feedback.",
+    "faq": {
+      "label": "FAQ",
+      "title": "Questions about building a mobile app",
+      "items": {
+        "one": { "question": "Do I need separate apps for iOS and Android?", "answer": "Often one cross-platform app (React Native) covers both stores efficiently. Native builds make sense for specific performance or platform needs." },
+        "two": { "question": "I only have an idea — can you help?", "answer": "Yes. We help refine the idea, define an MVP, and estimate timeline and budget before writing code." },
+        "three": { "question": "How long does app development take?", "answer": "A typical MVP takes 8 to 16 weeks. Complex apps with many integrations take longer." },
+        "four": { "question": "Do you publish to the App Store for me?", "answer": "Yes. We handle store assets, submission, and guide you through developer account setup if needed." },
+        "five": { "question": "Can the app connect to my existing systems?", "answer": "Usually yes — we integrate with APIs, databases, payment gateways, and third-party tools your business already uses." }
+      }
+    },
+    "ctaTitle": "Let's build your app",
+    "ctaText": "Share your idea and get a clear roadmap and quote.",
+    "ctaButton": "Request a quote",
+    "ctaWhatsapp": "Chat on WhatsApp"
+  },
+  "socialMediaCr": {
+    "metadata": {
+      "title": "Social Media Management in Costa Rica | LuSoft Studios",
+      "description": "Social media content creation and management for businesses in Costa Rica. Instagram, Facebook, LinkedIn — we create, schedule, and publish for you.",
+      "keywords": "social media management Costa Rica, community manager Costa Rica, social media content, Instagram management business"
+    },
+    "label": "Social Media",
+    "breadcrumb": "Social media management",
+    "footerLabel": "Social media in CR",
+    "title": "Social media management and content for your brand in Costa Rica",
+    "subtitle": "Stay visible on Instagram, Facebook, and LinkedIn without spending hours every day creating and posting.",
+    "intro": "Consistent social media builds trust, brings leads, and keeps your brand top of mind — but most business owners don't have time to plan content, design posts, and publish every week. LuSoft Studios handles organic social media management: strategy, copy, visuals, scheduling, and publishing. You review; we keep the calendar full.",
+    "benefitsTitle": "What you get",
+    "benefits": {
+      "one": { "title": "Consistent posting", "description": "A content calendar so your profiles stay active even when you're busy running the business." },
+      "two": { "title": "On-brand content", "description": "Graphics and copy aligned with your voice, colors, and audience — not generic templates." },
+      "three": { "title": "Platform-specific formats", "description": "Stories, reels, carousels, and posts sized and formatted for each network." },
+      "four": { "title": "Time back for your business", "description": "Focus on clients and operations while we handle the daily grind of social media." }
+    },
+    "processTitle": "How we manage your social media",
+    "processSubtitle": "Simple workflow — you stay in control of approvals.",
+    "process": {
+      "one": { "title": "Brand & goals", "description": "We learn your audience, tone, and what you want social media to achieve." },
+      "two": { "title": "Content plan", "description": "Monthly calendar with themes, post types, and key dates for your business." },
+      "three": { "title": "Create & review", "description": "We design and write content; you approve before anything goes live." },
+      "four": { "title": "Schedule & publish", "description": "Posts go out on the right days and times across your channels." },
+      "five": { "title": "Adjust & improve", "description": "We refine based on what performs and what your business needs next." }
+    },
+    "pricingTitle": "Social media management pricing",
+    "pricingBody": "Monthly packages for organic content typically start around $300–$800 USD depending on post volume, platforms, and design complexity. We quote based on how many posts per week, which networks, and whether you need video or only static content.",
+    "faq": {
+      "label": "FAQ",
+      "title": "Social media management FAQ",
+      "items": {
+        "one": { "question": "Which platforms do you manage?", "answer": "Instagram, Facebook, LinkedIn, and TikTok are most common. We focus on organic content and scheduling — not paid ads unless agreed separately." },
+        "two": { "question": "Do I need to give you photos?", "answer": "We can work with your photos, stock, or create simple branded graphics. A short brand guide helps us stay consistent." },
+        "three": { "question": "How many posts per month?", "answer": "Packages usually range from 8 to 20 posts per month across one or more platforms. We tailor volume to your goals and budget." },
+        "four": { "question": "Can you respond to comments and messages?", "answer": "Community management can be added. Standard packages focus on content creation and publishing." },
+        "five": { "question": "Is this only for large companies?", "answer": "No — we work with local businesses, professionals, and founders who need a steady presence without hiring full-time staff." }
+      }
+    },
+    "ctaTitle": "Let's grow your social presence",
+    "ctaText": "Get a custom content plan and monthly quote for your business.",
+    "ctaButton": "Request a quote",
+    "ctaWhatsapp": "Chat on WhatsApp"
+  },
+  "websiteCostCr": {
+    "metadata": {
+      "title": "How Much Does a Website Cost in Costa Rica? | LuSoft Studios",
+      "description": "Real website pricing in Costa Rica: what affects cost, price ranges for business sites, and when custom development is worth it. Free quote from LuSoft Studios.",
+      "keywords": "website cost Costa Rica, how much does a website cost, web design price Costa Rica, crear pagina web precio"
+    },
+    "label": "Pricing Guide",
+    "breadcrumb": "Website cost",
+    "footerLabel": "Website pricing",
+    "title": "How much does a website cost in Costa Rica?",
+    "subtitle": "Honest price ranges and what drives the cost — so you can budget with confidence.",
+    "intro": "If you're searching for website prices in Costa Rica, you've probably seen everything from ₡50,000 templates to quotes over $10,000. The truth is: cost depends on what you need the site to do. This guide breaks down typical ranges and when it makes sense to invest in a professional build.",
+    "benefitsTitle": "What affects website price",
+    "benefits": {
+      "one": { "title": "Number of pages & sections", "description": "A single landing page costs less than a multi-page site with blog, portfolio, and service areas." },
+      "two": { "title": "Custom design vs template", "description": "Unique design and branding take more time than adapting a pre-made theme." },
+      "three": { "title": "Features & integrations", "description": "Forms, booking, payments, bilingual content, CRM hooks, and dashboards add scope." },
+      "four": { "title": "SEO & performance", "description": "A site built for Google and speed is an investment that pays off in visibility and conversions." }
+    },
+    "processTitle": "Typical price ranges in Costa Rica",
+    "processSubtitle": "Ballpark figures in USD — every project is quoted individually.",
+    "process": {
+      "one": { "title": "Basic landing page ($400–$900)", "description": "One-page site for a specific offer or campaign. Good for testing an idea or a simple presence." },
+      "two": { "title": "Business website ($800–$2,500)", "description": "Multi-page site: home, services, about, contact. Custom design, mobile-friendly, basic SEO." },
+      "three": { "title": "Advanced site ($2,500–$6,000+)", "description": "Blog, bilingual, integrations, custom functionality, or higher design polish." },
+      "four": { "title": "E-commerce & web apps ($5,000+)", "description": "Online stores, client portals, and SaaS-style products — scoped by features." },
+      "five": { "title": "Ongoing costs", "description": "Domain (~$15/yr), hosting (~$10–$50/mo), and optional maintenance or content updates." }
+    },
+    "pricingTitle": "Wix vs professional development",
+    "pricingBody": "DIY builders are cheaper upfront but often cost more long-term in time, limitations, and SEO. A professional site in Costa Rica is worth it when you need credibility, Google visibility, custom features, or a product you're proud to share. We offer transparent quotes — tell us your budget and goals and we'll recommend the right scope.",
+    "faq": {
+      "label": "FAQ",
+      "title": "Website pricing FAQ",
+      "items": {
+        "one": { "question": "Why do quotes vary so much?", "answer": "Scope, design depth, technology, and who's doing the work (freelancer vs agency vs offshore) all change price. Always compare what's included, not just the number." },
+        "two": { "question": "Can I pay in colones?", "answer": "We quote in USD; payment can be arranged in colones at the exchange rate of the day if preferred." },
+        "three": { "question": "Is there a monthly fee?", "answer": "Development is usually a one-time project fee. Hosting and domain are small recurring costs. Optional maintenance plans are available." },
+        "four": { "question": "Do you offer payment plans?", "answer": "Yes — typically split across milestones: deposit, design approval, and launch." },
+        "five": { "question": "How do I get an exact quote?", "answer": "Book a short discovery call or send us your requirements. We'll respond within one business day with a clear proposal." }
+      }
+    },
+    "ctaTitle": "Get your custom quote",
+    "ctaText": "Tell us what you need — we'll send a clear price and timeline.",
+    "ctaButton": "Request a quote",
+    "ctaWhatsapp": "Chat on WhatsApp"
+  }
+}

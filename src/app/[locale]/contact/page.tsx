@@ -69,7 +69,20 @@ export default async function ContactPage({ params }: Props) {
                   <p className="text-xs uppercase tracking-wider text-muted">
                     {t("locationLabel")}
                   </p>
-                  <p className="mt-2 text-lg font-medium">{siteConfig.location}</p>
+                  <p className="mt-2 text-lg font-medium">{t("locationValue")}</p>
+                </GlowCard>
+                <GlowCard>
+                  <p className="text-xs uppercase tracking-wider text-muted">
+                    {t("whatsappLabel")}
+                  </p>
+                  <a
+                    href={siteConfig.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 block text-lg font-medium transition-colors hover:text-accent"
+                  >
+                    WhatsApp
+                  </a>
                 </GlowCard>
               </div>
             </Reveal>
